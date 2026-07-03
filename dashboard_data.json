@@ -1,0 +1,7913 @@
+{
+  "kpis": {
+    "total_materials": 50,
+    "total_inventory_value": 180292082.0,
+    "critical_stockouts": 1,
+    "materials_needing_reorder": 28,
+    "healthy_materials": 10,
+    "avg_lead_time_days": 9.0,
+    "avg_vendor_rating": 4.05,
+    "model_avg_mape_pct": 18.2,
+    "as_of_date": "2026-06-19",
+    "forecast_horizon_days": 60,
+    "training_mode": "scratch"
+  },
+  "materials": [
+    {
+      "Material_ID": "M001",
+      "Material_Name": "Iron Ore",
+      "Category": "Raw Material",
+      "Department": "Blast Furnace",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-C",
+      "Current_Stock": 1377.0,
+      "Reorder_Level": 419.0,
+      "Unit_Cost": 2786.0,
+      "Inventory_Value": 3836322.0,
+      "Lead_Time_Days": 6.0,
+      "Vendor_Rating": 3.7,
+      "Avg_Daily_Demand_Forecast": 78.38,
+      "Next7Day_Demand_Forecast": 553.0,
+      "Next30Day_Demand_Forecast": 2332.0,
+      "Days_Of_Stock_Remaining": 17.6,
+      "Projected_Shortage_Date": "2026-07-07",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1445.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 5.3,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M002",
+      "Material_Name": "Coal",
+      "Category": "Raw Material",
+      "Department": "Steel Melting Shop",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-B",
+      "Current_Stock": 586.0,
+      "Reorder_Level": 737.0,
+      "Unit_Cost": 1020.0,
+      "Inventory_Value": 597720.0,
+      "Lead_Time_Days": 9.0,
+      "Vendor_Rating": 4.2,
+      "Avg_Daily_Demand_Forecast": 100.04,
+      "Next7Day_Demand_Forecast": 629.0,
+      "Next30Day_Demand_Forecast": 3812.0,
+      "Days_Of_Stock_Remaining": 5.9,
+      "Projected_Shortage_Date": "2026-06-26",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 3315.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 2.9,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M003",
+      "Material_Name": "Coke",
+      "Category": "Raw Material",
+      "Department": "Rolling Mill",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-C",
+      "Current_Stock": 570.0,
+      "Reorder_Level": 267.0,
+      "Unit_Cost": 9428.0,
+      "Inventory_Value": 5373960.0,
+      "Lead_Time_Days": 6.0,
+      "Vendor_Rating": 3.1,
+      "Avg_Daily_Demand_Forecast": 42.37,
+      "Next7Day_Demand_Forecast": 258.0,
+      "Next30Day_Demand_Forecast": 1604.0,
+      "Days_Of_Stock_Remaining": 13.5,
+      "Projected_Shortage_Date": "2026-07-03",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 955.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 5.6,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M004",
+      "Material_Name": "Limestone",
+      "Category": "Raw Material",
+      "Department": "Steel Melting Shop",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-D",
+      "Current_Stock": 690.0,
+      "Reorder_Level": 380.0,
+      "Unit_Cost": 3115.0,
+      "Inventory_Value": 2149350.0,
+      "Lead_Time_Days": 15.0,
+      "Vendor_Rating": 4.9,
+      "Avg_Daily_Demand_Forecast": 58.86,
+      "Next7Day_Demand_Forecast": 417.0,
+      "Next30Day_Demand_Forecast": 1794.0,
+      "Days_Of_Stock_Remaining": 11.7,
+      "Projected_Shortage_Date": "2026-07-01",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1959.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 7.0,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M005",
+      "Material_Name": "Dolomite",
+      "Category": "Raw Material",
+      "Department": "Steel Melting Shop",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-A",
+      "Current_Stock": 683.0,
+      "Reorder_Level": 285.0,
+      "Unit_Cost": 2174.0,
+      "Inventory_Value": 1484842.0,
+      "Lead_Time_Days": 8.0,
+      "Vendor_Rating": 4.4,
+      "Avg_Daily_Demand_Forecast": 50.55,
+      "Next7Day_Demand_Forecast": 358.0,
+      "Next30Day_Demand_Forecast": 1629.0,
+      "Days_Of_Stock_Remaining": 13.5,
+      "Projected_Shortage_Date": "2026-07-02",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1238.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 3.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M006",
+      "Material_Name": "Scrap Steel",
+      "Category": "Raw Material",
+      "Department": "Rolling Mill",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-B",
+      "Current_Stock": 313.0,
+      "Reorder_Level": 211.0,
+      "Unit_Cost": 1211.0,
+      "Inventory_Value": 379043.0,
+      "Lead_Time_Days": 15.0,
+      "Vendor_Rating": 4.5,
+      "Avg_Daily_Demand_Forecast": 26.15,
+      "Next7Day_Demand_Forecast": 175.0,
+      "Next30Day_Demand_Forecast": 775.0,
+      "Days_Of_Stock_Remaining": 12.0,
+      "Projected_Shortage_Date": "2026-07-02",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 864.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 4.8,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M007",
+      "Material_Name": "Ferro Manganese",
+      "Category": "Raw Material",
+      "Department": "Maintenance",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-D",
+      "Current_Stock": 952.0,
+      "Reorder_Level": 634.0,
+      "Unit_Cost": 5303.0,
+      "Inventory_Value": 5048456.0,
+      "Lead_Time_Days": 11.0,
+      "Vendor_Rating": 3.5,
+      "Avg_Daily_Demand_Forecast": 64.02,
+      "Next7Day_Demand_Forecast": 452.0,
+      "Next30Day_Demand_Forecast": 1941.0,
+      "Days_Of_Stock_Remaining": 14.9,
+      "Projected_Shortage_Date": "2026-07-04",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1673.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 8.8,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M008",
+      "Material_Name": "Ferro Silicon",
+      "Category": "Raw Material",
+      "Department": "Rolling Mill",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-B",
+      "Current_Stock": 0.0,
+      "Reorder_Level": 675.0,
+      "Unit_Cost": 1639.0,
+      "Inventory_Value": 0.0,
+      "Lead_Time_Days": 14.0,
+      "Vendor_Rating": 4.8,
+      "Avg_Daily_Demand_Forecast": 71.52,
+      "Next7Day_Demand_Forecast": 494.0,
+      "Next30Day_Demand_Forecast": 2142.0,
+      "Days_Of_Stock_Remaining": 0.0,
+      "Projected_Shortage_Date": "2026-06-20",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 3147.0,
+      "Risk_Level": "Critical - Out of Stock",
+      "Forecast_MAPE_Pct": 2.9,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M009",
+      "Material_Name": "Bearings",
+      "Category": "Spare Part",
+      "Department": "Steel Melting Shop",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-B",
+      "Current_Stock": 561.0,
+      "Reorder_Level": 240.0,
+      "Unit_Cost": 2154.0,
+      "Inventory_Value": 1208394.0,
+      "Lead_Time_Days": 6.0,
+      "Vendor_Rating": 4.4,
+      "Avg_Daily_Demand_Forecast": 34.13,
+      "Next7Day_Demand_Forecast": 231.0,
+      "Next30Day_Demand_Forecast": 1000.0,
+      "Days_Of_Stock_Remaining": 16.4,
+      "Projected_Shortage_Date": "2026-07-07",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 668.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 7.3,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M010",
+      "Material_Name": "Conveyor Belt",
+      "Category": "Spare Part",
+      "Department": "Blast Furnace",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-C",
+      "Current_Stock": 840.0,
+      "Reorder_Level": 522.0,
+      "Unit_Cost": 3932.0,
+      "Inventory_Value": 3302880.0,
+      "Lead_Time_Days": 8.0,
+      "Vendor_Rating": 3.9,
+      "Avg_Daily_Demand_Forecast": 61.06,
+      "Next7Day_Demand_Forecast": 447.0,
+      "Next30Day_Demand_Forecast": 1953.0,
+      "Days_Of_Stock_Remaining": 13.8,
+      "Projected_Shortage_Date": "2026-07-02",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1480.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 3.4,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M011",
+      "Material_Name": "Gear Box",
+      "Category": "Spare Part",
+      "Department": "Maintenance",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-D",
+      "Current_Stock": 1230.0,
+      "Reorder_Level": 686.0,
+      "Unit_Cost": 3303.0,
+      "Inventory_Value": 4062690.0,
+      "Lead_Time_Days": 13.0,
+      "Vendor_Rating": 3.8,
+      "Avg_Daily_Demand_Forecast": 68.41,
+      "Next7Day_Demand_Forecast": 512.0,
+      "Next30Day_Demand_Forecast": 2026.0,
+      "Days_Of_Stock_Remaining": 18.0,
+      "Projected_Shortage_Date": "2026-07-07",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1712.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 2.7,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M012",
+      "Material_Name": "Hydraulic Pump",
+      "Category": "Equipment",
+      "Department": "Power Plant",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-C",
+      "Current_Stock": 468.0,
+      "Reorder_Level": 279.0,
+      "Unit_Cost": 9625.0,
+      "Inventory_Value": 4504500.0,
+      "Lead_Time_Days": 13.0,
+      "Vendor_Rating": 3.3,
+      "Avg_Daily_Demand_Forecast": 39.95,
+      "Next7Day_Demand_Forecast": 268.0,
+      "Next30Day_Demand_Forecast": 1194.0,
+      "Days_Of_Stock_Remaining": 11.7,
+      "Projected_Shortage_Date": "2026-07-02",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1250.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 4.1,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M013",
+      "Material_Name": "Electric Motor",
+      "Category": "Equipment",
+      "Department": "Blast Furnace",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-A",
+      "Current_Stock": 829.0,
+      "Reorder_Level": 396.0,
+      "Unit_Cost": 5668.0,
+      "Inventory_Value": 4698772.0,
+      "Lead_Time_Days": 3.0,
+      "Vendor_Rating": 3.5,
+      "Avg_Daily_Demand_Forecast": 44.66,
+      "Next7Day_Demand_Forecast": 302.0,
+      "Next30Day_Demand_Forecast": 1348.0,
+      "Days_Of_Stock_Remaining": 18.6,
+      "Projected_Shortage_Date": "2026-07-08",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 645.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 6.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M014",
+      "Material_Name": "Transformer",
+      "Category": "Equipment",
+      "Department": "Power Plant",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-A",
+      "Current_Stock": 100.0,
+      "Reorder_Level": 190.0,
+      "Unit_Cost": 5655.0,
+      "Inventory_Value": 565500.0,
+      "Lead_Time_Days": 14.0,
+      "Vendor_Rating": 3.4,
+      "Avg_Daily_Demand_Forecast": 22.17,
+      "Next7Day_Demand_Forecast": 145.0,
+      "Next30Day_Demand_Forecast": 655.0,
+      "Days_Of_Stock_Remaining": 4.5,
+      "Projected_Shortage_Date": "2026-06-25",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 875.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 6.6,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M015",
+      "Material_Name": "Roller Assembly",
+      "Category": "Spare Part",
+      "Department": "Rolling Mill",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-D",
+      "Current_Stock": 1510.0,
+      "Reorder_Level": 576.0,
+      "Unit_Cost": 4839.0,
+      "Inventory_Value": 7306890.0,
+      "Lead_Time_Days": 5.0,
+      "Vendor_Rating": 3.6,
+      "Avg_Daily_Demand_Forecast": 51.22,
+      "Next7Day_Demand_Forecast": 391.0,
+      "Next30Day_Demand_Forecast": 1289.0,
+      "Days_Of_Stock_Remaining": 29.5,
+      "Projected_Shortage_Date": "2026-07-24",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 283.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 6.3,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M016",
+      "Material_Name": "Welding Rod",
+      "Category": "Consumable",
+      "Department": "Power Plant",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-A",
+      "Current_Stock": 1282.0,
+      "Reorder_Level": 667.0,
+      "Unit_Cost": 7043.0,
+      "Inventory_Value": 9029126.0,
+      "Lead_Time_Days": 9.0,
+      "Vendor_Rating": 4.9,
+      "Avg_Daily_Demand_Forecast": 86.07,
+      "Next7Day_Demand_Forecast": 603.0,
+      "Next30Day_Demand_Forecast": 2492.0,
+      "Days_Of_Stock_Remaining": 14.9,
+      "Projected_Shortage_Date": "2026-07-05",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 2075.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 6.3,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M017",
+      "Material_Name": "Lubricating Oil",
+      "Category": "Consumable",
+      "Department": "Coke Oven",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-D",
+      "Current_Stock": 370.0,
+      "Reorder_Level": 665.0,
+      "Unit_Cost": 1271.0,
+      "Inventory_Value": 470270.0,
+      "Lead_Time_Days": 15.0,
+      "Vendor_Rating": 4.5,
+      "Avg_Daily_Demand_Forecast": 79.25,
+      "Next7Day_Demand_Forecast": 634.0,
+      "Next30Day_Demand_Forecast": 1277.0,
+      "Days_Of_Stock_Remaining": 4.7,
+      "Projected_Shortage_Date": "2026-06-24",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 3196.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 4.9,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M018",
+      "Material_Name": "Grease",
+      "Category": "Consumable",
+      "Department": "Steel Melting Shop",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-A",
+      "Current_Stock": 513.0,
+      "Reorder_Level": 175.0,
+      "Unit_Cost": 1540.0,
+      "Inventory_Value": 790020.0,
+      "Lead_Time_Days": 12.0,
+      "Vendor_Rating": 3.4,
+      "Avg_Daily_Demand_Forecast": 28.34,
+      "Next7Day_Demand_Forecast": 197.0,
+      "Next30Day_Demand_Forecast": 850.0,
+      "Days_Of_Stock_Remaining": 18.1,
+      "Projected_Shortage_Date": "2026-07-08",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 677.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 4.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M019",
+      "Material_Name": "Safety Helmet",
+      "Category": "Consumable",
+      "Department": "Steel Melting Shop",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-B",
+      "Current_Stock": 238.0,
+      "Reorder_Level": 533.0,
+      "Unit_Cost": 688.0,
+      "Inventory_Value": 163744.0,
+      "Lead_Time_Days": 11.0,
+      "Vendor_Rating": 3.6,
+      "Avg_Daily_Demand_Forecast": 56.68,
+      "Next7Day_Demand_Forecast": 429.0,
+      "Next30Day_Demand_Forecast": 1292.0,
+      "Days_Of_Stock_Remaining": 4.2,
+      "Projected_Shortage_Date": "2026-06-23",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 2086.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 8.3,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M020",
+      "Material_Name": "Safety Gloves",
+      "Category": "Consumable",
+      "Department": "Power Plant",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-D",
+      "Current_Stock": 511.0,
+      "Reorder_Level": 231.0,
+      "Unit_Cost": 6073.0,
+      "Inventory_Value": 3103303.0,
+      "Lead_Time_Days": 15.0,
+      "Vendor_Rating": 4.4,
+      "Avg_Daily_Demand_Forecast": 18.41,
+      "Next7Day_Demand_Forecast": 134.0,
+      "Next30Day_Demand_Forecast": 467.0,
+      "Days_Of_Stock_Remaining": 27.8,
+      "Projected_Shortage_Date": "2026-07-21",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 318.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 2.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M021",
+      "Material_Name": "Oxygen Cylinder",
+      "Category": "Consumable",
+      "Department": "Power Plant",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-A",
+      "Current_Stock": 578.0,
+      "Reorder_Level": 413.0,
+      "Unit_Cost": 4815.0,
+      "Inventory_Value": 2783070.0,
+      "Lead_Time_Days": 14.0,
+      "Vendor_Rating": 4.2,
+      "Avg_Daily_Demand_Forecast": 66.36,
+      "Next7Day_Demand_Forecast": 440.0,
+      "Next30Day_Demand_Forecast": 1957.0,
+      "Days_Of_Stock_Remaining": 8.7,
+      "Projected_Shortage_Date": "2026-06-29",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 2342.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 8.3,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M022",
+      "Material_Name": "Compressor",
+      "Category": "Equipment",
+      "Department": "Maintenance",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-C",
+      "Current_Stock": 433.0,
+      "Reorder_Level": 668.0,
+      "Unit_Cost": 5389.0,
+      "Inventory_Value": 2333437.0,
+      "Lead_Time_Days": 13.0,
+      "Vendor_Rating": 5.0,
+      "Avg_Daily_Demand_Forecast": 64.7,
+      "Next7Day_Demand_Forecast": 509.0,
+      "Next30Day_Demand_Forecast": 1322.0,
+      "Days_Of_Stock_Remaining": 6.7,
+      "Projected_Shortage_Date": "2026-06-25",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 2349.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 4.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M023",
+      "Material_Name": "Valve",
+      "Category": "Spare Part",
+      "Department": "Maintenance",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-D",
+      "Current_Stock": 1106.0,
+      "Reorder_Level": 396.0,
+      "Unit_Cost": 9337.0,
+      "Inventory_Value": 10326722.0,
+      "Lead_Time_Days": 5.0,
+      "Vendor_Rating": 3.5,
+      "Avg_Daily_Demand_Forecast": 76.36,
+      "Next7Day_Demand_Forecast": 525.0,
+      "Next30Day_Demand_Forecast": 2322.0,
+      "Days_Of_Stock_Remaining": 14.5,
+      "Projected_Shortage_Date": "2026-07-04",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1567.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 8.6,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M024",
+      "Material_Name": "Sensor",
+      "Category": "Spare Part",
+      "Department": "Power Plant",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-B",
+      "Current_Stock": 419.0,
+      "Reorder_Level": 970.0,
+      "Unit_Cost": 819.0,
+      "Inventory_Value": 343161.0,
+      "Lead_Time_Days": 10.0,
+      "Vendor_Rating": 3.9,
+      "Avg_Daily_Demand_Forecast": 89.14,
+      "Next7Day_Demand_Forecast": 614.0,
+      "Next30Day_Demand_Forecast": 2454.0,
+      "Days_Of_Stock_Remaining": 4.7,
+      "Projected_Shortage_Date": "2026-06-24",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 3146.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 5.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M025",
+      "Material_Name": "Pressure Gauge",
+      "Category": "Spare Part",
+      "Department": "Maintenance",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-D",
+      "Current_Stock": 949.0,
+      "Reorder_Level": 475.0,
+      "Unit_Cost": 1449.0,
+      "Inventory_Value": 1375101.0,
+      "Lead_Time_Days": 6.0,
+      "Vendor_Rating": 4.7,
+      "Avg_Daily_Demand_Forecast": 43.23,
+      "Next7Day_Demand_Forecast": 310.0,
+      "Next30Day_Demand_Forecast": 1199.0,
+      "Days_Of_Stock_Remaining": 22.0,
+      "Projected_Shortage_Date": "2026-07-13",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 607.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 3.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M026",
+      "Material_Name": "PLC Module",
+      "Category": "Equipment",
+      "Department": "Maintenance",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-D",
+      "Current_Stock": 672.0,
+      "Reorder_Level": 396.0,
+      "Unit_Cost": 9227.0,
+      "Inventory_Value": 6200544.0,
+      "Lead_Time_Days": 4.0,
+      "Vendor_Rating": 3.9,
+      "Avg_Daily_Demand_Forecast": 70.32,
+      "Next7Day_Demand_Forecast": 452.0,
+      "Next30Day_Demand_Forecast": 2071.0,
+      "Days_Of_Stock_Remaining": 9.6,
+      "Projected_Shortage_Date": "2026-06-30",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1719.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 6.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M027",
+      "Material_Name": "Cooling Fan",
+      "Category": "Spare Part",
+      "Department": "Coke Oven",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-C",
+      "Current_Stock": 178.0,
+      "Reorder_Level": 197.0,
+      "Unit_Cost": 9145.0,
+      "Inventory_Value": 1627810.0,
+      "Lead_Time_Days": 7.0,
+      "Vendor_Rating": 4.6,
+      "Avg_Daily_Demand_Forecast": 26.36,
+      "Next7Day_Demand_Forecast": 186.0,
+      "Next30Day_Demand_Forecast": 779.0,
+      "Days_Of_Stock_Remaining": 6.8,
+      "Projected_Shortage_Date": "2026-06-26",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 797.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 7.7,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M028",
+      "Material_Name": "Industrial Cable",
+      "Category": "Consumable",
+      "Department": "Rolling Mill",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-D",
+      "Current_Stock": 1104.0,
+      "Reorder_Level": 347.0,
+      "Unit_Cost": 3795.0,
+      "Inventory_Value": 4189680.0,
+      "Lead_Time_Days": 14.0,
+      "Vendor_Rating": 4.2,
+      "Avg_Daily_Demand_Forecast": 33.1,
+      "Next7Day_Demand_Forecast": 270.0,
+      "Next30Day_Demand_Forecast": 336.0,
+      "Days_Of_Stock_Remaining": 33.4,
+      "Projected_Shortage_Date": "2026-08-04",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 352.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 6.8,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M029",
+      "Material_Name": "Steel Rod",
+      "Category": "Raw Material",
+      "Department": "Steel Melting Shop",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-A",
+      "Current_Stock": 34.0,
+      "Reorder_Level": 437.0,
+      "Unit_Cost": 7897.0,
+      "Inventory_Value": 268498.0,
+      "Lead_Time_Days": 11.0,
+      "Vendor_Rating": 4.3,
+      "Avg_Daily_Demand_Forecast": 48.49,
+      "Next7Day_Demand_Forecast": 325.0,
+      "Next30Day_Demand_Forecast": 1313.0,
+      "Days_Of_Stock_Remaining": 0.7,
+      "Projected_Shortage_Date": "2026-06-20",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1954.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 7.0,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M030",
+      "Material_Name": "Steel Plate",
+      "Category": "Raw Material",
+      "Department": "Blast Furnace",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-B",
+      "Current_Stock": 166.0,
+      "Reorder_Level": 245.0,
+      "Unit_Cost": 4108.0,
+      "Inventory_Value": 681928.0,
+      "Lead_Time_Days": 6.0,
+      "Vendor_Rating": 4.0,
+      "Avg_Daily_Demand_Forecast": 34.64,
+      "Next7Day_Demand_Forecast": 243.0,
+      "Next30Day_Demand_Forecast": 1028.0,
+      "Days_Of_Stock_Remaining": 4.8,
+      "Projected_Shortage_Date": "2026-06-24",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1081.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 4.0,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M031",
+      "Material_Name": "Copper Wire",
+      "Category": "Consumable",
+      "Department": "Blast Furnace",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-C",
+      "Current_Stock": 1518.0,
+      "Reorder_Level": 468.0,
+      "Unit_Cost": 5913.0,
+      "Inventory_Value": 8975934.0,
+      "Lead_Time_Days": 3.0,
+      "Vendor_Rating": 4.5,
+      "Avg_Daily_Demand_Forecast": 88.34,
+      "Next7Day_Demand_Forecast": 616.0,
+      "Next30Day_Demand_Forecast": 2664.0,
+      "Days_Of_Stock_Remaining": 17.2,
+      "Projected_Shortage_Date": "2026-07-07",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1397.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 4.1,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M032",
+      "Material_Name": "Industrial Paint",
+      "Category": "Consumable",
+      "Department": "Maintenance",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-D",
+      "Current_Stock": 293.0,
+      "Reorder_Level": 307.0,
+      "Unit_Cost": 9855.0,
+      "Inventory_Value": 2887515.0,
+      "Lead_Time_Days": 5.0,
+      "Vendor_Rating": 3.4,
+      "Avg_Daily_Demand_Forecast": 35.07,
+      "Next7Day_Demand_Forecast": 245.0,
+      "Next30Day_Demand_Forecast": 1003.0,
+      "Days_Of_Stock_Remaining": 8.4,
+      "Projected_Shortage_Date": "2026-06-28",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 934.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 3.5,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M033",
+      "Material_Name": "Refractory Brick",
+      "Category": "Raw Material",
+      "Department": "Blast Furnace",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-A",
+      "Current_Stock": 429.0,
+      "Reorder_Level": 279.0,
+      "Unit_Cost": 2088.0,
+      "Inventory_Value": 895752.0,
+      "Lead_Time_Days": 4.0,
+      "Vendor_Rating": 4.8,
+      "Avg_Daily_Demand_Forecast": 35.16,
+      "Next7Day_Demand_Forecast": 247.0,
+      "Next30Day_Demand_Forecast": 935.0,
+      "Days_Of_Stock_Remaining": 12.2,
+      "Projected_Shortage_Date": "2026-07-02",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 767.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 4.7,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M034",
+      "Material_Name": "Boiler Tube",
+      "Category": "Spare Part",
+      "Department": "Coke Oven",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-A",
+      "Current_Stock": 1383.0,
+      "Reorder_Level": 347.0,
+      "Unit_Cost": 2112.0,
+      "Inventory_Value": 2920896.0,
+      "Lead_Time_Days": 3.0,
+      "Vendor_Rating": 4.8,
+      "Avg_Daily_Demand_Forecast": 35.88,
+      "Next7Day_Demand_Forecast": 298.0,
+      "Next30Day_Demand_Forecast": 680.0,
+      "Days_Of_Stock_Remaining": 38.5,
+      "Projected_Shortage_Date": "2026-08-05",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 0.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 4.4,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M035",
+      "Material_Name": "Industrial Filter",
+      "Category": "Consumable",
+      "Department": "Steel Melting Shop",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-B",
+      "Current_Stock": 1670.0,
+      "Reorder_Level": 750.0,
+      "Unit_Cost": 3616.0,
+      "Inventory_Value": 6038720.0,
+      "Lead_Time_Days": 6.0,
+      "Vendor_Rating": 3.1,
+      "Avg_Daily_Demand_Forecast": 98.7,
+      "Next7Day_Demand_Forecast": 653.0,
+      "Next30Day_Demand_Forecast": 2895.0,
+      "Days_Of_Stock_Remaining": 16.9,
+      "Projected_Shortage_Date": "2026-07-07",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1883.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 5.7,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M036",
+      "Material_Name": "Chain Drive",
+      "Category": "Spare Part",
+      "Department": "Power Plant",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-A",
+      "Current_Stock": 552.0,
+      "Reorder_Level": 170.0,
+      "Unit_Cost": 7760.0,
+      "Inventory_Value": 4283520.0,
+      "Lead_Time_Days": 4.0,
+      "Vendor_Rating": 3.3,
+      "Avg_Daily_Demand_Forecast": 30.43,
+      "Next7Day_Demand_Forecast": 201.0,
+      "Next30Day_Demand_Forecast": 1191.0,
+      "Days_Of_Stock_Remaining": 18.1,
+      "Projected_Shortage_Date": "2026-07-06",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 483.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 6.6,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M037",
+      "Material_Name": "Pulley",
+      "Category": "Spare Part",
+      "Department": "Coke Oven",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-B",
+      "Current_Stock": 1491.0,
+      "Reorder_Level": 565.0,
+      "Unit_Cost": 741.0,
+      "Inventory_Value": 1104831.0,
+      "Lead_Time_Days": 11.0,
+      "Vendor_Rating": 4.0,
+      "Avg_Daily_Demand_Forecast": 103.33,
+      "Next7Day_Demand_Forecast": 710.0,
+      "Next30Day_Demand_Forecast": 3299.0,
+      "Days_Of_Stock_Remaining": 14.4,
+      "Projected_Shortage_Date": "2026-07-03",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 2745.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 8.8,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M038",
+      "Material_Name": "Control Switch",
+      "Category": "Spare Part",
+      "Department": "Rolling Mill",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-D",
+      "Current_Stock": 946.0,
+      "Reorder_Level": 942.0,
+      "Unit_Cost": 8386.0,
+      "Inventory_Value": 7933156.0,
+      "Lead_Time_Days": 10.0,
+      "Vendor_Rating": 3.2,
+      "Avg_Daily_Demand_Forecast": 87.05,
+      "Next7Day_Demand_Forecast": 630.0,
+      "Next30Day_Demand_Forecast": 2293.0,
+      "Days_Of_Stock_Remaining": 10.9,
+      "Projected_Shortage_Date": "2026-07-01",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 2536.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 5.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M039",
+      "Material_Name": "Circuit Breaker",
+      "Category": "Equipment",
+      "Department": "Power Plant",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-A",
+      "Current_Stock": 312.0,
+      "Reorder_Level": 299.0,
+      "Unit_Cost": 4845.0,
+      "Inventory_Value": 1511640.0,
+      "Lead_Time_Days": 9.0,
+      "Vendor_Rating": 4.9,
+      "Avg_Daily_Demand_Forecast": 65.55,
+      "Next7Day_Demand_Forecast": 426.0,
+      "Next30Day_Demand_Forecast": 2395.0,
+      "Days_Of_Stock_Remaining": 4.8,
+      "Projected_Shortage_Date": "2026-06-25",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 2245.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 5.7,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M040",
+      "Material_Name": "Nut Bolt Set",
+      "Category": "Consumable",
+      "Department": "Maintenance",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-D",
+      "Current_Stock": 225.0,
+      "Reorder_Level": 598.0,
+      "Unit_Cost": 9605.0,
+      "Inventory_Value": 2161125.0,
+      "Lead_Time_Days": 14.0,
+      "Vendor_Rating": 3.9,
+      "Avg_Daily_Demand_Forecast": 116.77,
+      "Next7Day_Demand_Forecast": 741.0,
+      "Next30Day_Demand_Forecast": 4852.0,
+      "Days_Of_Stock_Remaining": 1.9,
+      "Projected_Shortage_Date": "2026-06-22",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 4913.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 6.7,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M041",
+      "Material_Name": "Industrial Battery",
+      "Category": "Equipment",
+      "Department": "Steel Melting Shop",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-D",
+      "Current_Stock": 490.0,
+      "Reorder_Level": 381.0,
+      "Unit_Cost": 9989.0,
+      "Inventory_Value": 4894610.0,
+      "Lead_Time_Days": 3.0,
+      "Vendor_Rating": 3.3,
+      "Avg_Daily_Demand_Forecast": 64.49,
+      "Next7Day_Demand_Forecast": 422.0,
+      "Next30Day_Demand_Forecast": 1884.0,
+      "Days_Of_Stock_Remaining": 7.6,
+      "Projected_Shortage_Date": "2026-06-28",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1638.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 6.1,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M042",
+      "Material_Name": "Hydraulic Hose",
+      "Category": "Spare Part",
+      "Department": "Blast Furnace",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-B",
+      "Current_Stock": 58.0,
+      "Reorder_Level": 134.0,
+      "Unit_Cost": 8738.0,
+      "Inventory_Value": 506804.0,
+      "Lead_Time_Days": 10.0,
+      "Vendor_Rating": 4.5,
+      "Avg_Daily_Demand_Forecast": 16.34,
+      "Next7Day_Demand_Forecast": 122.0,
+      "Next30Day_Demand_Forecast": 261.0,
+      "Days_Of_Stock_Remaining": 3.6,
+      "Projected_Shortage_Date": "2026-06-23",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 596.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 5.8,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M043",
+      "Material_Name": "Crane Hook",
+      "Category": "Spare Part",
+      "Department": "Rolling Mill",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-D",
+      "Current_Stock": 1312.0,
+      "Reorder_Level": 370.0,
+      "Unit_Cost": 1622.0,
+      "Inventory_Value": 2128064.0,
+      "Lead_Time_Days": 5.0,
+      "Vendor_Rating": 3.1,
+      "Avg_Daily_Demand_Forecast": 70.37,
+      "Next7Day_Demand_Forecast": 475.0,
+      "Next30Day_Demand_Forecast": 2021.0,
+      "Days_Of_Stock_Remaining": 18.6,
+      "Projected_Shortage_Date": "2026-07-09",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1151.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 3.7,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M044",
+      "Material_Name": "Rubber Seal",
+      "Category": "Spare Part",
+      "Department": "Coke Oven",
+      "Supplier": "L&T Industrial",
+      "Warehouse": "WH-A",
+      "Current_Stock": 163.0,
+      "Reorder_Level": 510.0,
+      "Unit_Cost": 4533.0,
+      "Inventory_Value": 738879.0,
+      "Lead_Time_Days": 12.0,
+      "Vendor_Rating": 3.5,
+      "Avg_Daily_Demand_Forecast": 75.88,
+      "Next7Day_Demand_Forecast": 499.0,
+      "Next30Day_Demand_Forecast": 2066.0,
+      "Days_Of_Stock_Remaining": 2.1,
+      "Projected_Shortage_Date": "2026-06-22",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 3024.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 6.3,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M045",
+      "Material_Name": "Bearing Housing",
+      "Category": "Spare Part",
+      "Department": "Blast Furnace",
+      "Supplier": "Bharat Industrial Supplies",
+      "Warehouse": "WH-C",
+      "Current_Stock": 308.0,
+      "Reorder_Level": 102.0,
+      "Unit_Cost": 9065.0,
+      "Inventory_Value": 2792020.0,
+      "Lead_Time_Days": 12.0,
+      "Vendor_Rating": 4.2,
+      "Avg_Daily_Demand_Forecast": 19.36,
+      "Next7Day_Demand_Forecast": 132.0,
+      "Next30Day_Demand_Forecast": 544.0,
+      "Days_Of_Stock_Remaining": 15.9,
+      "Projected_Shortage_Date": "2026-07-07",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 505.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 7.6,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M046",
+      "Material_Name": "Temperature Sensor",
+      "Category": "Spare Part",
+      "Department": "Power Plant",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-D",
+      "Current_Stock": 479.0,
+      "Reorder_Level": 325.0,
+      "Unit_Cost": 6984.0,
+      "Inventory_Value": 3345336.0,
+      "Lead_Time_Days": 7.0,
+      "Vendor_Rating": 4.5,
+      "Avg_Daily_Demand_Forecast": 40.68,
+      "Next7Day_Demand_Forecast": 277.0,
+      "Next30Day_Demand_Forecast": 1177.0,
+      "Days_Of_Stock_Remaining": 11.8,
+      "Projected_Shortage_Date": "2026-07-02",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1026.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 5.5,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M047",
+      "Material_Name": "Flow Meter",
+      "Category": "Spare Part",
+      "Department": "Power Plant",
+      "Supplier": "SAIL Logistics",
+      "Warehouse": "WH-A",
+      "Current_Stock": 432.0,
+      "Reorder_Level": 565.0,
+      "Unit_Cost": 652.0,
+      "Inventory_Value": 281664.0,
+      "Lead_Time_Days": 4.0,
+      "Vendor_Rating": 4.2,
+      "Avg_Daily_Demand_Forecast": 67.65,
+      "Next7Day_Demand_Forecast": 499.0,
+      "Next30Day_Demand_Forecast": 1991.0,
+      "Days_Of_Stock_Remaining": 6.4,
+      "Projected_Shortage_Date": "2026-06-26",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 1868.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 2.6,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M048",
+      "Material_Name": "Industrial Lamp",
+      "Category": "Consumable",
+      "Department": "Maintenance",
+      "Supplier": "Tata Mining",
+      "Warehouse": "WH-A",
+      "Current_Stock": 2234.0,
+      "Reorder_Level": 1077.0,
+      "Unit_Cost": 8788.0,
+      "Inventory_Value": 19632392.0,
+      "Lead_Time_Days": 6.0,
+      "Vendor_Rating": 4.0,
+      "Avg_Daily_Demand_Forecast": 109.87,
+      "Next7Day_Demand_Forecast": 786.0,
+      "Next30Day_Demand_Forecast": 3252.0,
+      "Days_Of_Stock_Remaining": 20.3,
+      "Projected_Shortage_Date": "2026-07-10",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 1721.0,
+      "Risk_Level": "Low - Healthy",
+      "Forecast_MAPE_Pct": 6.4,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M049",
+      "Material_Name": "Metal Sheet",
+      "Category": "Raw Material",
+      "Department": "Blast Furnace",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-C",
+      "Current_Stock": 1677.0,
+      "Reorder_Level": 963.0,
+      "Unit_Cost": 5169.0,
+      "Inventory_Value": 8668413.0,
+      "Lead_Time_Days": 8.0,
+      "Vendor_Rating": 4.5,
+      "Avg_Daily_Demand_Forecast": 124.81,
+      "Next7Day_Demand_Forecast": 816.0,
+      "Next30Day_Demand_Forecast": 3908.0,
+      "Days_Of_Stock_Remaining": 13.4,
+      "Projected_Shortage_Date": "2026-07-03",
+      "Reorder_Now": false,
+      "Suggested_Order_Qty": 3066.0,
+      "Risk_Level": "Medium - Monitor",
+      "Forecast_MAPE_Pct": 8.2,
+      "Last_Trained_On": "2026-06-23 16:22"
+    },
+    {
+      "Material_ID": "M050",
+      "Material_Name": "Welding Machine",
+      "Category": "Equipment",
+      "Department": "Coke Oven",
+      "Supplier": "JSW Suppliers",
+      "Warehouse": "WH-D",
+      "Current_Stock": 1133.0,
+      "Reorder_Level": 801.0,
+      "Unit_Cost": 9166.0,
+      "Inventory_Value": 10385078.0,
+      "Lead_Time_Days": 15.0,
+      "Vendor_Rating": 4.9,
+      "Avg_Daily_Demand_Forecast": 99.15,
+      "Next7Day_Demand_Forecast": 683.0,
+      "Next30Day_Demand_Forecast": 3106.0,
+      "Days_Of_Stock_Remaining": 11.4,
+      "Projected_Shortage_Date": "2026-07-01",
+      "Reorder_Now": true,
+      "Suggested_Order_Qty": 3329.0,
+      "Risk_Level": "High - Reorder Now",
+      "Forecast_MAPE_Pct": 4.6,
+      "Last_Trained_On": "2026-06-23 16:22"
+    }
+  ],
+  "category_breakdown": [
+    {
+      "Category": "Consumable",
+      "Material_Count": 12,
+      "Total_Stock": 10536.0,
+      "Total_Value": 60224899.0,
+      "Avg_Days_Of_Stock": 14.7
+    },
+    {
+      "Category": "Equipment",
+      "Material_Count": 8,
+      "Total_Stock": 4437.0,
+      "Total_Value": 35094081.0,
+      "Avg_Days_Of_Stock": 9.4
+    },
+    {
+      "Category": "Raw Material",
+      "Material_Count": 12,
+      "Total_Stock": 7477.0,
+      "Total_Value": 29384284.0,
+      "Avg_Days_Of_Stock": 10.0
+    },
+    {
+      "Category": "Spare Part",
+      "Material_Count": 18,
+      "Total_Stock": 13917.0,
+      "Total_Value": 55588818.0,
+      "Avg_Days_Of_Stock": 14.8
+    }
+  ],
+  "department_breakdown": [
+    {
+      "Department": "Blast Furnace",
+      "Total_Closing_Stock": 7202
+    },
+    {
+      "Department": "Coke Oven",
+      "Total_Closing_Stock": 4718
+    },
+    {
+      "Department": "Maintenance",
+      "Total_Closing_Stock": 8094
+    },
+    {
+      "Department": "Power Plant",
+      "Total_Closing_Stock": 5133
+    },
+    {
+      "Department": "Rolling Mill",
+      "Total_Closing_Stock": 5755
+    },
+    {
+      "Department": "Steel Melting Shop",
+      "Total_Closing_Stock": 5465
+    }
+  ],
+  "daily_trend": [
+    {
+      "Date": "2026-01-01",
+      "Type": "history",
+      "Total_Issued": 3339.0,
+      "Total_Predicted": 3367.2,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 124.0
+        },
+        {
+          "name": "M048",
+          "qty": 117.0
+        },
+        {
+          "name": "M050",
+          "qty": 113.0
+        },
+        {
+          "name": "M038",
+          "qty": 112.0
+        },
+        {
+          "name": "M024",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-02",
+      "Type": "history",
+      "Total_Issued": 3321.0,
+      "Total_Predicted": 3295.4,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 129.0
+        },
+        {
+          "name": "M048",
+          "qty": 115.0
+        },
+        {
+          "name": "M049",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 113.0
+        },
+        {
+          "name": "M037",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-03",
+      "Type": "history",
+      "Total_Issued": 2860.0,
+      "Total_Predicted": 3179.6,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 110.0
+        },
+        {
+          "name": "M038",
+          "qty": 109.0
+        },
+        {
+          "name": "M017",
+          "qty": 105.0
+        },
+        {
+          "name": "M024",
+          "qty": 102.0
+        },
+        {
+          "name": "M050",
+          "qty": 96.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-04",
+      "Type": "history",
+      "Total_Issued": 2013.0,
+      "Total_Predicted": 2856.5,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 79.0
+        },
+        {
+          "name": "M048",
+          "qty": 75.0
+        },
+        {
+          "name": "M017",
+          "qty": 72.0
+        },
+        {
+          "name": "M038",
+          "qty": 70.0
+        },
+        {
+          "name": "M049",
+          "qty": 63.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-05",
+      "Type": "history",
+      "Total_Issued": 3311.0,
+      "Total_Predicted": 2976.6,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 119.0
+        },
+        {
+          "name": "M017",
+          "qty": 116.0
+        },
+        {
+          "name": "M024",
+          "qty": 115.0
+        },
+        {
+          "name": "M037",
+          "qty": 114.0
+        },
+        {
+          "name": "M048",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-06",
+      "Type": "history",
+      "Total_Issued": 3354.0,
+      "Total_Predicted": 3046.4,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 127.0
+        },
+        {
+          "name": "M017",
+          "qty": 117.0
+        },
+        {
+          "name": "M038",
+          "qty": 113.0
+        },
+        {
+          "name": "M024",
+          "qty": 112.0
+        },
+        {
+          "name": "M049",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-07",
+      "Type": "history",
+      "Total_Issued": 3350.0,
+      "Total_Predicted": 3081.1,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 125.0
+        },
+        {
+          "name": "M024",
+          "qty": 122.0
+        },
+        {
+          "name": "M048",
+          "qty": 119.0
+        },
+        {
+          "name": "M038",
+          "qty": 112.0
+        },
+        {
+          "name": "M050",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-08",
+      "Type": "history",
+      "Total_Issued": 3328.0,
+      "Total_Predicted": 3055.6,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 123.0
+        },
+        {
+          "name": "M024",
+          "qty": 117.0
+        },
+        {
+          "name": "M038",
+          "qty": 116.0
+        },
+        {
+          "name": "M037",
+          "qty": 114.0
+        },
+        {
+          "name": "M049",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-09",
+      "Type": "history",
+      "Total_Issued": 3362.0,
+      "Total_Predicted": 3143.9,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 133.0
+        },
+        {
+          "name": "M017",
+          "qty": 126.0
+        },
+        {
+          "name": "M024",
+          "qty": 122.0
+        },
+        {
+          "name": "M048",
+          "qty": 120.0
+        },
+        {
+          "name": "M049",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-10",
+      "Type": "history",
+      "Total_Issued": 2864.0,
+      "Total_Predicted": 3110.8,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 106.0
+        },
+        {
+          "name": "M017",
+          "qty": 100.0
+        },
+        {
+          "name": "M024",
+          "qty": 100.0
+        },
+        {
+          "name": "M049",
+          "qty": 96.0
+        },
+        {
+          "name": "M048",
+          "qty": 94.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-11",
+      "Type": "history",
+      "Total_Issued": 1991.0,
+      "Total_Predicted": 3003.0,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 73.0
+        },
+        {
+          "name": "M037",
+          "qty": 70.0
+        },
+        {
+          "name": "M017",
+          "qty": 69.0
+        },
+        {
+          "name": "M048",
+          "qty": 69.0
+        },
+        {
+          "name": "M024",
+          "qty": 68.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-12",
+      "Type": "history",
+      "Total_Issued": 3379.0,
+      "Total_Predicted": 3030.1,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 132.0
+        },
+        {
+          "name": "M048",
+          "qty": 128.0
+        },
+        {
+          "name": "M038",
+          "qty": 126.0
+        },
+        {
+          "name": "M049",
+          "qty": 120.0
+        },
+        {
+          "name": "M017",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-13",
+      "Type": "history",
+      "Total_Issued": 3347.0,
+      "Total_Predicted": 3080.7,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 130.0
+        },
+        {
+          "name": "M048",
+          "qty": 125.0
+        },
+        {
+          "name": "M017",
+          "qty": 123.0
+        },
+        {
+          "name": "M037",
+          "qty": 117.0
+        },
+        {
+          "name": "M049",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-14",
+      "Type": "history",
+      "Total_Issued": 3311.0,
+      "Total_Predicted": 3091.0,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 129.0
+        },
+        {
+          "name": "M038",
+          "qty": 122.0
+        },
+        {
+          "name": "M017",
+          "qty": 119.0
+        },
+        {
+          "name": "M048",
+          "qty": 113.0
+        },
+        {
+          "name": "M049",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-15",
+      "Type": "history",
+      "Total_Issued": 3347.0,
+      "Total_Predicted": 3125.2,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 128.0
+        },
+        {
+          "name": "M038",
+          "qty": 127.0
+        },
+        {
+          "name": "M024",
+          "qty": 124.0
+        },
+        {
+          "name": "M048",
+          "qty": 120.0
+        },
+        {
+          "name": "M049",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-16",
+      "Type": "history",
+      "Total_Issued": 3352.0,
+      "Total_Predicted": 3112.7,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 117.0
+        },
+        {
+          "name": "M038",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 114.0
+        },
+        {
+          "name": "M017",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-17",
+      "Type": "history",
+      "Total_Issued": 2893.0,
+      "Total_Predicted": 3093.9,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 110.0
+        },
+        {
+          "name": "M048",
+          "qty": 107.0
+        },
+        {
+          "name": "M049",
+          "qty": 100.0
+        },
+        {
+          "name": "M017",
+          "qty": 98.0
+        },
+        {
+          "name": "M022",
+          "qty": 96.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-18",
+      "Type": "history",
+      "Total_Issued": 2016.0,
+      "Total_Predicted": 3028.3,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 71.0
+        },
+        {
+          "name": "M048",
+          "qty": 70.0
+        },
+        {
+          "name": "M049",
+          "qty": 69.0
+        },
+        {
+          "name": "M037",
+          "qty": 68.0
+        },
+        {
+          "name": "M038",
+          "qty": 67.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-19",
+      "Type": "history",
+      "Total_Issued": 3357.0,
+      "Total_Predicted": 3089.6,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 125.0
+        },
+        {
+          "name": "M024",
+          "qty": 124.0
+        },
+        {
+          "name": "M038",
+          "qty": 120.0
+        },
+        {
+          "name": "M017",
+          "qty": 114.0
+        },
+        {
+          "name": "M037",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-20",
+      "Type": "history",
+      "Total_Issued": 3338.0,
+      "Total_Predicted": 3097.1,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 123.0
+        },
+        {
+          "name": "M017",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 116.0
+        },
+        {
+          "name": "M037",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-21",
+      "Type": "history",
+      "Total_Issued": 3394.0,
+      "Total_Predicted": 3056.2,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 126.0
+        },
+        {
+          "name": "M048",
+          "qty": 125.0
+        },
+        {
+          "name": "M017",
+          "qty": 120.0
+        },
+        {
+          "name": "M049",
+          "qty": 120.0
+        },
+        {
+          "name": "M024",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-22",
+      "Type": "history",
+      "Total_Issued": 3344.0,
+      "Total_Predicted": 3109.7,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 121.0
+        },
+        {
+          "name": "M048",
+          "qty": 121.0
+        },
+        {
+          "name": "M037",
+          "qty": 118.0
+        },
+        {
+          "name": "M038",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-23",
+      "Type": "history",
+      "Total_Issued": 3386.0,
+      "Total_Predicted": 3081.9,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 127.0
+        },
+        {
+          "name": "M038",
+          "qty": 123.0
+        },
+        {
+          "name": "M048",
+          "qty": 122.0
+        },
+        {
+          "name": "M024",
+          "qty": 113.0
+        },
+        {
+          "name": "M049",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-24",
+      "Type": "history",
+      "Total_Issued": 2821.0,
+      "Total_Predicted": 3086.3,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 106.0
+        },
+        {
+          "name": "M024",
+          "qty": 100.0
+        },
+        {
+          "name": "M050",
+          "qty": 97.0
+        },
+        {
+          "name": "M037",
+          "qty": 95.0
+        },
+        {
+          "name": "M017",
+          "qty": 94.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-25",
+      "Type": "history",
+      "Total_Issued": 2010.0,
+      "Total_Predicted": 3116.2,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 75.0
+        },
+        {
+          "name": "M017",
+          "qty": 72.0
+        },
+        {
+          "name": "M024",
+          "qty": 68.0
+        },
+        {
+          "name": "M022",
+          "qty": 67.0
+        },
+        {
+          "name": "M037",
+          "qty": 66.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-26",
+      "Type": "history",
+      "Total_Issued": 3319.0,
+      "Total_Predicted": 3054.0,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 126.0
+        },
+        {
+          "name": "M037",
+          "qty": 122.0
+        },
+        {
+          "name": "M049",
+          "qty": 118.0
+        },
+        {
+          "name": "M017",
+          "qty": 114.0
+        },
+        {
+          "name": "M048",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-27",
+      "Type": "history",
+      "Total_Issued": 3359.0,
+      "Total_Predicted": 3099.8,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 124.0
+        },
+        {
+          "name": "M049",
+          "qty": 121.0
+        },
+        {
+          "name": "M017",
+          "qty": 120.0
+        },
+        {
+          "name": "M024",
+          "qty": 120.0
+        },
+        {
+          "name": "M038",
+          "qty": 118.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-28",
+      "Type": "history",
+      "Total_Issued": 3332.0,
+      "Total_Predicted": 2994.4,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 121.0
+        },
+        {
+          "name": "M049",
+          "qty": 121.0
+        },
+        {
+          "name": "M017",
+          "qty": 120.0
+        },
+        {
+          "name": "M024",
+          "qty": 118.0
+        },
+        {
+          "name": "M048",
+          "qty": 115.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-29",
+      "Type": "history",
+      "Total_Issued": 3350.0,
+      "Total_Predicted": 3106.8,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 122.0
+        },
+        {
+          "name": "M024",
+          "qty": 120.0
+        },
+        {
+          "name": "M050",
+          "qty": 116.0
+        },
+        {
+          "name": "M017",
+          "qty": 112.0
+        },
+        {
+          "name": "M037",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-30",
+      "Type": "history",
+      "Total_Issued": 3337.0,
+      "Total_Predicted": 3096.2,
+      "Top_5": [
+        {
+          "name": "M037",
+          "qty": 119.0
+        },
+        {
+          "name": "M024",
+          "qty": 118.0
+        },
+        {
+          "name": "M038",
+          "qty": 118.0
+        },
+        {
+          "name": "M048",
+          "qty": 114.0
+        },
+        {
+          "name": "M017",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-01-31",
+      "Type": "history",
+      "Total_Issued": 2854.0,
+      "Total_Predicted": 3065.8,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 105.0
+        },
+        {
+          "name": "M024",
+          "qty": 104.0
+        },
+        {
+          "name": "M017",
+          "qty": 102.0
+        },
+        {
+          "name": "M048",
+          "qty": 100.0
+        },
+        {
+          "name": "M049",
+          "qty": 100.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-01",
+      "Type": "history",
+      "Total_Issued": 2013.0,
+      "Total_Predicted": 3077.8,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 71.0
+        },
+        {
+          "name": "M017",
+          "qty": 70.0
+        },
+        {
+          "name": "M024",
+          "qty": 70.0
+        },
+        {
+          "name": "M038",
+          "qty": 69.0
+        },
+        {
+          "name": "M048",
+          "qty": 67.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-02",
+      "Type": "history",
+      "Total_Issued": 3334.0,
+      "Total_Predicted": 3074.8,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 126.0
+        },
+        {
+          "name": "M024",
+          "qty": 123.0
+        },
+        {
+          "name": "M050",
+          "qty": 117.0
+        },
+        {
+          "name": "M017",
+          "qty": 116.0
+        },
+        {
+          "name": "M048",
+          "qty": 115.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-03",
+      "Type": "history",
+      "Total_Issued": 3328.0,
+      "Total_Predicted": 3112.2,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 121.0
+        },
+        {
+          "name": "M050",
+          "qty": 116.0
+        },
+        {
+          "name": "M024",
+          "qty": 112.0
+        },
+        {
+          "name": "M049",
+          "qty": 111.0
+        },
+        {
+          "name": "M037",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-04",
+      "Type": "history",
+      "Total_Issued": 3398.0,
+      "Total_Predicted": 3081.9,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 121.0
+        },
+        {
+          "name": "M037",
+          "qty": 118.0
+        },
+        {
+          "name": "M038",
+          "qty": 115.0
+        },
+        {
+          "name": "M048",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-05",
+      "Type": "history",
+      "Total_Issued": 3329.0,
+      "Total_Predicted": 3084.5,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 125.0
+        },
+        {
+          "name": "M037",
+          "qty": 117.0
+        },
+        {
+          "name": "M050",
+          "qty": 115.0
+        },
+        {
+          "name": "M048",
+          "qty": 114.0
+        },
+        {
+          "name": "M017",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-06",
+      "Type": "history",
+      "Total_Issued": 3376.0,
+      "Total_Predicted": 3058.8,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 125.0
+        },
+        {
+          "name": "M038",
+          "qty": 119.0
+        },
+        {
+          "name": "M050",
+          "qty": 116.0
+        },
+        {
+          "name": "M017",
+          "qty": 112.0
+        },
+        {
+          "name": "M037",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-07",
+      "Type": "history",
+      "Total_Issued": 2849.0,
+      "Total_Predicted": 3102.1,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 102.0
+        },
+        {
+          "name": "M048",
+          "qty": 101.0
+        },
+        {
+          "name": "M038",
+          "qty": 98.0
+        },
+        {
+          "name": "M037",
+          "qty": 97.0
+        },
+        {
+          "name": "M049",
+          "qty": 97.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-08",
+      "Type": "history",
+      "Total_Issued": 2027.0,
+      "Total_Predicted": 3103.8,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 76.0
+        },
+        {
+          "name": "M048",
+          "qty": 72.0
+        },
+        {
+          "name": "M017",
+          "qty": 70.0
+        },
+        {
+          "name": "M038",
+          "qty": 70.0
+        },
+        {
+          "name": "M024",
+          "qty": 67.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-09",
+      "Type": "history",
+      "Total_Issued": 3339.0,
+      "Total_Predicted": 3084.5,
+      "Top_5": [
+        {
+          "name": "M037",
+          "qty": 123.0
+        },
+        {
+          "name": "M038",
+          "qty": 121.0
+        },
+        {
+          "name": "M049",
+          "qty": 114.0
+        },
+        {
+          "name": "M048",
+          "qty": 112.0
+        },
+        {
+          "name": "M024",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-10",
+      "Type": "history",
+      "Total_Issued": 3352.0,
+      "Total_Predicted": 3105.2,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 124.0
+        },
+        {
+          "name": "M037",
+          "qty": 118.0
+        },
+        {
+          "name": "M017",
+          "qty": 117.0
+        },
+        {
+          "name": "M038",
+          "qty": 115.0
+        },
+        {
+          "name": "M048",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-11",
+      "Type": "history",
+      "Total_Issued": 3369.0,
+      "Total_Predicted": 3123.8,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 133.0
+        },
+        {
+          "name": "M048",
+          "qty": 126.0
+        },
+        {
+          "name": "M024",
+          "qty": 124.0
+        },
+        {
+          "name": "M017",
+          "qty": 123.0
+        },
+        {
+          "name": "M049",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-12",
+      "Type": "history",
+      "Total_Issued": 3333.0,
+      "Total_Predicted": 3073.3,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 126.0
+        },
+        {
+          "name": "M038",
+          "qty": 121.0
+        },
+        {
+          "name": "M048",
+          "qty": 117.0
+        },
+        {
+          "name": "M024",
+          "qty": 116.0
+        },
+        {
+          "name": "M017",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-13",
+      "Type": "history",
+      "Total_Issued": 3319.0,
+      "Total_Predicted": 3106.0,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 130.0
+        },
+        {
+          "name": "M038",
+          "qty": 117.0
+        },
+        {
+          "name": "M037",
+          "qty": 115.0
+        },
+        {
+          "name": "M017",
+          "qty": 113.0
+        },
+        {
+          "name": "M049",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-14",
+      "Type": "history",
+      "Total_Issued": 2840.0,
+      "Total_Predicted": 3130.1,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 108.0
+        },
+        {
+          "name": "M024",
+          "qty": 101.0
+        },
+        {
+          "name": "M049",
+          "qty": 99.0
+        },
+        {
+          "name": "M050",
+          "qty": 97.0
+        },
+        {
+          "name": "M038",
+          "qty": 96.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-15",
+      "Type": "history",
+      "Total_Issued": 2011.0,
+      "Total_Predicted": 3095.1,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 74.0
+        },
+        {
+          "name": "M049",
+          "qty": 72.0
+        },
+        {
+          "name": "M038",
+          "qty": 67.0
+        },
+        {
+          "name": "M048",
+          "qty": 67.0
+        },
+        {
+          "name": "M024",
+          "qty": 66.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-16",
+      "Type": "history",
+      "Total_Issued": 3310.0,
+      "Total_Predicted": 3082.1,
+      "Top_5": [
+        {
+          "name": "M037",
+          "qty": 120.0
+        },
+        {
+          "name": "M038",
+          "qty": 119.0
+        },
+        {
+          "name": "M024",
+          "qty": 114.0
+        },
+        {
+          "name": "M017",
+          "qty": 111.0
+        },
+        {
+          "name": "M048",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-17",
+      "Type": "history",
+      "Total_Issued": 3337.0,
+      "Total_Predicted": 3047.8,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 122.0
+        },
+        {
+          "name": "M037",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 118.0
+        },
+        {
+          "name": "M017",
+          "qty": 116.0
+        },
+        {
+          "name": "M024",
+          "qty": 116.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-18",
+      "Type": "history",
+      "Total_Issued": 3361.0,
+      "Total_Predicted": 3075.0,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 122.0
+        },
+        {
+          "name": "M050",
+          "qty": 122.0
+        },
+        {
+          "name": "M017",
+          "qty": 117.0
+        },
+        {
+          "name": "M048",
+          "qty": 117.0
+        },
+        {
+          "name": "M024",
+          "qty": 116.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-19",
+      "Type": "history",
+      "Total_Issued": 3348.0,
+      "Total_Predicted": 3045.7,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 123.0
+        },
+        {
+          "name": "M048",
+          "qty": 119.0
+        },
+        {
+          "name": "M017",
+          "qty": 116.0
+        },
+        {
+          "name": "M038",
+          "qty": 116.0
+        },
+        {
+          "name": "M050",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-20",
+      "Type": "history",
+      "Total_Issued": 3332.0,
+      "Total_Predicted": 2993.7,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 125.0
+        },
+        {
+          "name": "M049",
+          "qty": 120.0
+        },
+        {
+          "name": "M038",
+          "qty": 115.0
+        },
+        {
+          "name": "M048",
+          "qty": 114.0
+        },
+        {
+          "name": "M037",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-21",
+      "Type": "history",
+      "Total_Issued": 2836.0,
+      "Total_Predicted": 3117.7,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 108.0
+        },
+        {
+          "name": "M048",
+          "qty": 102.0
+        },
+        {
+          "name": "M038",
+          "qty": 99.0
+        },
+        {
+          "name": "M017",
+          "qty": 98.0
+        },
+        {
+          "name": "M024",
+          "qty": 92.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-22",
+      "Type": "history",
+      "Total_Issued": 2003.0,
+      "Total_Predicted": 3078.1,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 71.0
+        },
+        {
+          "name": "M017",
+          "qty": 70.0
+        },
+        {
+          "name": "M038",
+          "qty": 69.0
+        },
+        {
+          "name": "M049",
+          "qty": 69.0
+        },
+        {
+          "name": "M048",
+          "qty": 68.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-23",
+      "Type": "history",
+      "Total_Issued": 3365.0,
+      "Total_Predicted": 3072.0,
+      "Top_5": [
+        {
+          "name": "M037",
+          "qty": 121.0
+        },
+        {
+          "name": "M049",
+          "qty": 120.0
+        },
+        {
+          "name": "M017",
+          "qty": 119.0
+        },
+        {
+          "name": "M038",
+          "qty": 117.0
+        },
+        {
+          "name": "M048",
+          "qty": 116.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-24",
+      "Type": "history",
+      "Total_Issued": 3383.0,
+      "Total_Predicted": 3119.0,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 129.0
+        },
+        {
+          "name": "M038",
+          "qty": 127.0
+        },
+        {
+          "name": "M017",
+          "qty": 121.0
+        },
+        {
+          "name": "M049",
+          "qty": 120.0
+        },
+        {
+          "name": "M048",
+          "qty": 118.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-25",
+      "Type": "history",
+      "Total_Issued": 3360.0,
+      "Total_Predicted": 3068.6,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 120.0
+        },
+        {
+          "name": "M024",
+          "qty": 120.0
+        },
+        {
+          "name": "M038",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 118.0
+        },
+        {
+          "name": "M050",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-26",
+      "Type": "history",
+      "Total_Issued": 3325.0,
+      "Total_Predicted": 3036.0,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 118.0
+        },
+        {
+          "name": "M038",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 113.0
+        },
+        {
+          "name": "M024",
+          "qty": 112.0
+        },
+        {
+          "name": "M037",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-27",
+      "Type": "history",
+      "Total_Issued": 3325.0,
+      "Total_Predicted": 3101.2,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 122.0
+        },
+        {
+          "name": "M038",
+          "qty": 120.0
+        },
+        {
+          "name": "M050",
+          "qty": 112.0
+        },
+        {
+          "name": "M049",
+          "qty": 111.0
+        },
+        {
+          "name": "M017",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-02-28",
+      "Type": "history",
+      "Total_Issued": 2847.0,
+      "Total_Predicted": 3071.9,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 108.0
+        },
+        {
+          "name": "M024",
+          "qty": 101.0
+        },
+        {
+          "name": "M038",
+          "qty": 97.0
+        },
+        {
+          "name": "M049",
+          "qty": 96.0
+        },
+        {
+          "name": "M017",
+          "qty": 95.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-01",
+      "Type": "history",
+      "Total_Issued": 2011.0,
+      "Total_Predicted": 3153.5,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 71.0
+        },
+        {
+          "name": "M024",
+          "qty": 71.0
+        },
+        {
+          "name": "M048",
+          "qty": 71.0
+        },
+        {
+          "name": "M049",
+          "qty": 70.0
+        },
+        {
+          "name": "M037",
+          "qty": 66.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-02",
+      "Type": "history",
+      "Total_Issued": 3339.0,
+      "Total_Predicted": 3022.0,
+      "Top_5": [
+        {
+          "name": "M037",
+          "qty": 120.0
+        },
+        {
+          "name": "M048",
+          "qty": 118.0
+        },
+        {
+          "name": "M017",
+          "qty": 116.0
+        },
+        {
+          "name": "M049",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-03",
+      "Type": "history",
+      "Total_Issued": 3330.0,
+      "Total_Predicted": 3075.6,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 122.0
+        },
+        {
+          "name": "M017",
+          "qty": 119.0
+        },
+        {
+          "name": "M050",
+          "qty": 118.0
+        },
+        {
+          "name": "M024",
+          "qty": 117.0
+        },
+        {
+          "name": "M037",
+          "qty": 115.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-04",
+      "Type": "history",
+      "Total_Issued": 3327.0,
+      "Total_Predicted": 3070.3,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 125.0
+        },
+        {
+          "name": "M050",
+          "qty": 125.0
+        },
+        {
+          "name": "M038",
+          "qty": 119.0
+        },
+        {
+          "name": "M049",
+          "qty": 117.0
+        },
+        {
+          "name": "M037",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-05",
+      "Type": "history",
+      "Total_Issued": 3308.0,
+      "Total_Predicted": 3083.8,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 122.0
+        },
+        {
+          "name": "M038",
+          "qty": 117.0
+        },
+        {
+          "name": "M049",
+          "qty": 114.0
+        },
+        {
+          "name": "M037",
+          "qty": 110.0
+        },
+        {
+          "name": "M048",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-06",
+      "Type": "history",
+      "Total_Issued": 3313.0,
+      "Total_Predicted": 3107.5,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 121.0
+        },
+        {
+          "name": "M017",
+          "qty": 120.0
+        },
+        {
+          "name": "M038",
+          "qty": 114.0
+        },
+        {
+          "name": "M048",
+          "qty": 108.0
+        },
+        {
+          "name": "M037",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-07",
+      "Type": "history",
+      "Total_Issued": 2891.0,
+      "Total_Predicted": 3094.9,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 109.0
+        },
+        {
+          "name": "M048",
+          "qty": 108.0
+        },
+        {
+          "name": "M037",
+          "qty": 99.0
+        },
+        {
+          "name": "M049",
+          "qty": 98.0
+        },
+        {
+          "name": "M050",
+          "qty": 97.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-08",
+      "Type": "history",
+      "Total_Issued": 1995.0,
+      "Total_Predicted": 3077.8,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 74.0
+        },
+        {
+          "name": "M017",
+          "qty": 71.0
+        },
+        {
+          "name": "M037",
+          "qty": 71.0
+        },
+        {
+          "name": "M038",
+          "qty": 68.0
+        },
+        {
+          "name": "M050",
+          "qty": 66.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-09",
+      "Type": "history",
+      "Total_Issued": 3308.0,
+      "Total_Predicted": 3083.6,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 121.0
+        },
+        {
+          "name": "M049",
+          "qty": 120.0
+        },
+        {
+          "name": "M017",
+          "qty": 113.0
+        },
+        {
+          "name": "M024",
+          "qty": 111.0
+        },
+        {
+          "name": "M050",
+          "qty": 105.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-10",
+      "Type": "history",
+      "Total_Issued": 3344.0,
+      "Total_Predicted": 3089.2,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 126.0
+        },
+        {
+          "name": "M038",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 113.0
+        },
+        {
+          "name": "M050",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-11",
+      "Type": "history",
+      "Total_Issued": 3326.0,
+      "Total_Predicted": 3061.2,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 120.0
+        },
+        {
+          "name": "M049",
+          "qty": 117.0
+        },
+        {
+          "name": "M017",
+          "qty": 114.0
+        },
+        {
+          "name": "M048",
+          "qty": 114.0
+        },
+        {
+          "name": "M050",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-12",
+      "Type": "history",
+      "Total_Issued": 3312.0,
+      "Total_Predicted": 3041.9,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 121.0
+        },
+        {
+          "name": "M038",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 118.0
+        },
+        {
+          "name": "M017",
+          "qty": 110.0
+        },
+        {
+          "name": "M037",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-13",
+      "Type": "history",
+      "Total_Issued": 3328.0,
+      "Total_Predicted": 3061.9,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 120.0
+        },
+        {
+          "name": "M049",
+          "qty": 119.0
+        },
+        {
+          "name": "M017",
+          "qty": 116.0
+        },
+        {
+          "name": "M048",
+          "qty": 115.0
+        },
+        {
+          "name": "M024",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-14",
+      "Type": "history",
+      "Total_Issued": 2827.0,
+      "Total_Predicted": 3088.4,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 106.0
+        },
+        {
+          "name": "M049",
+          "qty": 103.0
+        },
+        {
+          "name": "M050",
+          "qty": 100.0
+        },
+        {
+          "name": "M017",
+          "qty": 98.0
+        },
+        {
+          "name": "M048",
+          "qty": 96.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-15",
+      "Type": "history",
+      "Total_Issued": 2015.0,
+      "Total_Predicted": 3043.9,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 76.0
+        },
+        {
+          "name": "M017",
+          "qty": 72.0
+        },
+        {
+          "name": "M049",
+          "qty": 70.0
+        },
+        {
+          "name": "M038",
+          "qty": 68.0
+        },
+        {
+          "name": "M024",
+          "qty": 67.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-16",
+      "Type": "history",
+      "Total_Issued": 3278.0,
+      "Total_Predicted": 3126.6,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 118.0
+        },
+        {
+          "name": "M049",
+          "qty": 117.0
+        },
+        {
+          "name": "M017",
+          "qty": 116.0
+        },
+        {
+          "name": "M037",
+          "qty": 110.0
+        },
+        {
+          "name": "M038",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-17",
+      "Type": "history",
+      "Total_Issued": 3341.0,
+      "Total_Predicted": 3096.0,
+      "Top_5": [
+        {
+          "name": "M017",
+          "qty": 127.0
+        },
+        {
+          "name": "M024",
+          "qty": 121.0
+        },
+        {
+          "name": "M049",
+          "qty": 119.0
+        },
+        {
+          "name": "M038",
+          "qty": 116.0
+        },
+        {
+          "name": "M048",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-18",
+      "Type": "history",
+      "Total_Issued": 3320.0,
+      "Total_Predicted": 3066.3,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 122.0
+        },
+        {
+          "name": "M050",
+          "qty": 117.0
+        },
+        {
+          "name": "M037",
+          "qty": 115.0
+        },
+        {
+          "name": "M017",
+          "qty": 112.0
+        },
+        {
+          "name": "M048",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-19",
+      "Type": "history",
+      "Total_Issued": 3316.0,
+      "Total_Predicted": 3035.2,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 122.0
+        },
+        {
+          "name": "M037",
+          "qty": 121.0
+        },
+        {
+          "name": "M048",
+          "qty": 119.0
+        },
+        {
+          "name": "M017",
+          "qty": 112.0
+        },
+        {
+          "name": "M038",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-20",
+      "Type": "history",
+      "Total_Issued": 3296.0,
+      "Total_Predicted": 3080.1,
+      "Top_5": [
+        {
+          "name": "M038",
+          "qty": 116.0
+        },
+        {
+          "name": "M049",
+          "qty": 113.0
+        },
+        {
+          "name": "M050",
+          "qty": 112.0
+        },
+        {
+          "name": "M017",
+          "qty": 110.0
+        },
+        {
+          "name": "M048",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-22",
+      "Type": "history",
+      "Total_Issued": 1996.0,
+      "Total_Predicted": 1994.0,
+      "Top_5": [
+        {
+          "name": "Sensor",
+          "qty": 73.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 71.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 69.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 68.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 68.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-23",
+      "Type": "history",
+      "Total_Issued": 3319.0,
+      "Total_Predicted": 3315.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 124.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 114.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 113.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-24",
+      "Type": "history",
+      "Total_Issued": 3337.0,
+      "Total_Predicted": 3313.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 125.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 122.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 116.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-25",
+      "Type": "history",
+      "Total_Issued": 3286.0,
+      "Total_Predicted": 3318.0,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 118.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 116.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 114.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-26",
+      "Type": "history",
+      "Total_Issued": 3318.0,
+      "Total_Predicted": 3313.9,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 119.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 113.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 113.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 108.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-27",
+      "Type": "history",
+      "Total_Issued": 3312.0,
+      "Total_Predicted": 3315.7,
+      "Top_5": [
+        {
+          "name": "Control Switch",
+          "qty": 120.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 119.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 115.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 111.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-28",
+      "Type": "history",
+      "Total_Issued": 2810.0,
+      "Total_Predicted": 2826.4,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 101.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 101.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 101.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 98.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 90.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-29",
+      "Type": "history",
+      "Total_Issued": 2003.0,
+      "Total_Predicted": 1993.2,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 75.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 72.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 72.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 68.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 68.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-30",
+      "Type": "history",
+      "Total_Issued": 3374.0,
+      "Total_Predicted": 3314.9,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 137.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 114.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 112.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-03-31",
+      "Type": "history",
+      "Total_Issued": 3313.0,
+      "Total_Predicted": 3312.2,
+      "Top_5": [
+        {
+          "name": "Pulley",
+          "qty": 118.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 118.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 115.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 108.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-01",
+      "Type": "history",
+      "Total_Issued": 3330.0,
+      "Total_Predicted": 3317.4,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 123.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 118.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 115.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 114.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-02",
+      "Type": "history",
+      "Total_Issued": 3339.0,
+      "Total_Predicted": 3313.7,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 124.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 121.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 118.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 114.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-03",
+      "Type": "history",
+      "Total_Issued": 3338.0,
+      "Total_Predicted": 3315.8,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 118.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 115.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 115.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 113.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-04",
+      "Type": "history",
+      "Total_Issued": 2789.0,
+      "Total_Predicted": 2825.3,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 98.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 97.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 97.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 96.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 93.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-05",
+      "Type": "history",
+      "Total_Issued": 1972.0,
+      "Total_Predicted": 1992.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 77.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 72.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 71.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 66.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 64.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-06",
+      "Type": "history",
+      "Total_Issued": 3303.0,
+      "Total_Predicted": 3313.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 124.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 121.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 114.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-07",
+      "Type": "history",
+      "Total_Issued": 3280.0,
+      "Total_Predicted": 3310.5,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 122.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 117.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 110.0
+        },
+        {
+          "name": "Welding Rod",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-08",
+      "Type": "history",
+      "Total_Issued": 3318.0,
+      "Total_Predicted": 3314.5,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 121.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 118.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 116.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 113.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-09",
+      "Type": "history",
+      "Total_Issued": 3333.0,
+      "Total_Predicted": 3310.5,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 124.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 116.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 113.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-10",
+      "Type": "history",
+      "Total_Issued": 3303.0,
+      "Total_Predicted": 3311.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 127.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 120.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 116.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 110.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-11",
+      "Type": "history",
+      "Total_Issued": 2797.0,
+      "Total_Predicted": 2821.0,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 104.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 98.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 96.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 94.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 94.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-12",
+      "Type": "history",
+      "Total_Issued": 1971.0,
+      "Total_Predicted": 1986.8,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 72.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 70.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 66.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 65.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 62.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-13",
+      "Type": "history",
+      "Total_Issued": 3332.0,
+      "Total_Predicted": 3306.9,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 128.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 118.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 116.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 111.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-14",
+      "Type": "history",
+      "Total_Issued": 3296.0,
+      "Total_Predicted": 3302.8,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 120.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 114.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 113.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-15",
+      "Type": "history",
+      "Total_Issued": 3268.0,
+      "Total_Predicted": 3306.7,
+      "Top_5": [
+        {
+          "name": "Sensor",
+          "qty": 117.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 116.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 110.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-16",
+      "Type": "history",
+      "Total_Issued": 3317.0,
+      "Total_Predicted": 3301.0,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 127.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 116.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 115.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 113.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-17",
+      "Type": "history",
+      "Total_Issued": 3349.0,
+      "Total_Predicted": 3301.1,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 119.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 117.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 113.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-18",
+      "Type": "history",
+      "Total_Issued": 2818.0,
+      "Total_Predicted": 2809.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 109.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 101.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 96.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 94.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 93.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-19",
+      "Type": "history",
+      "Total_Issued": 1992.0,
+      "Total_Predicted": 1975.2,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 79.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 73.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 70.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 69.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 67.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-20",
+      "Type": "history",
+      "Total_Issued": 3269.0,
+      "Total_Predicted": 3294.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 131.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 117.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 109.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-21",
+      "Type": "history",
+      "Total_Issued": 3290.0,
+      "Total_Predicted": 3289.3,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 122.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 114.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 110.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 108.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-22",
+      "Type": "history",
+      "Total_Issued": 3330.0,
+      "Total_Predicted": 3292.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 125.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 116.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-23",
+      "Type": "history",
+      "Total_Issued": 3267.0,
+      "Total_Predicted": 3286.4,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 117.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 109.0
+        },
+        {
+          "name": "Welding Rod",
+          "qty": 108.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 107.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-24",
+      "Type": "history",
+      "Total_Issued": 3297.0,
+      "Total_Predicted": 3285.8,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 116.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 116.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 115.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 114.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-25",
+      "Type": "history",
+      "Total_Issued": 2752.0,
+      "Total_Predicted": 2794.0,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 104.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 96.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 92.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 92.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 88.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-26",
+      "Type": "history",
+      "Total_Issued": 1953.0,
+      "Total_Predicted": 1959.5,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 70.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 66.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 65.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 64.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 64.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-27",
+      "Type": "history",
+      "Total_Issued": 3294.0,
+      "Total_Predicted": 3279.0,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 124.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 115.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 110.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-28",
+      "Type": "history",
+      "Total_Issued": 3250.0,
+      "Total_Predicted": 3274.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 128.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 114.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 108.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 105.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-29",
+      "Type": "history",
+      "Total_Issued": 3265.0,
+      "Total_Predicted": 3278.2,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 119.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 118.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 113.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 111.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 104.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-04-30",
+      "Type": "history",
+      "Total_Issued": 3298.0,
+      "Total_Predicted": 3272.8,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 122.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 109.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 109.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-01",
+      "Type": "history",
+      "Total_Issued": 3247.0,
+      "Total_Predicted": 3273.0,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 117.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 111.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 106.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 104.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 103.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-02",
+      "Type": "history",
+      "Total_Issued": 2792.0,
+      "Total_Predicted": 2782.2,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 104.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 97.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 97.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 97.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 90.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-03",
+      "Type": "history",
+      "Total_Issued": 1971.0,
+      "Total_Predicted": 1948.4,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 77.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 69.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 68.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 66.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 64.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-04",
+      "Type": "history",
+      "Total_Issued": 3306.0,
+      "Total_Predicted": 3268.8,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 122.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 114.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 112.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 110.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-05",
+      "Type": "history",
+      "Total_Issued": 3283.0,
+      "Total_Predicted": 3266.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 119.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 115.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 113.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 113.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-06",
+      "Type": "history",
+      "Total_Issued": 3286.0,
+      "Total_Predicted": 3270.8,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 127.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 121.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 107.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-07",
+      "Type": "history",
+      "Total_Issued": 3219.0,
+      "Total_Predicted": 3266.2,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 117.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 113.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 109.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-08",
+      "Type": "history",
+      "Total_Issued": 3247.0,
+      "Total_Predicted": 3268.0,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 117.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 111.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 111.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-09",
+      "Type": "history",
+      "Total_Issued": 2778.0,
+      "Total_Predicted": 2778.4,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 102.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 98.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 94.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 94.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 90.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-10",
+      "Type": "history",
+      "Total_Issued": 1953.0,
+      "Total_Predicted": 1945.6,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 69.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 66.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 66.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 66.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 64.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-11",
+      "Type": "history",
+      "Total_Issued": 3255.0,
+      "Total_Predicted": 3267.2,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 114.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 113.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-12",
+      "Type": "history",
+      "Total_Issued": 3260.0,
+      "Total_Predicted": 3264.9,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 123.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 120.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 113.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-13",
+      "Type": "history",
+      "Total_Issued": 3295.0,
+      "Total_Predicted": 3270.3,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 122.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 121.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 113.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-14",
+      "Type": "history",
+      "Total_Issued": 3256.0,
+      "Total_Predicted": 3267.0,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 123.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 117.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 115.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 113.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 105.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-15",
+      "Type": "history",
+      "Total_Issued": 3239.0,
+      "Total_Predicted": 3269.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 116.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 113.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 108.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 103.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 102.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-16",
+      "Type": "history",
+      "Total_Issued": 2799.0,
+      "Total_Predicted": 2780.2,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 105.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 101.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 97.0
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 92.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 92.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-17",
+      "Type": "history",
+      "Total_Issued": 1948.0,
+      "Total_Predicted": 1947.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 79.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 69.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 67.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 66.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 63.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-18",
+      "Type": "history",
+      "Total_Issued": 3288.0,
+      "Total_Predicted": 3269.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 128.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 115.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 115.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 108.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-19",
+      "Type": "history",
+      "Total_Issued": 3245.0,
+      "Total_Predicted": 3267.5,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 115.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 113.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 111.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 108.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-20",
+      "Type": "history",
+      "Total_Issued": 3260.0,
+      "Total_Predicted": 3273.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 120.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 115.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 112.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-21",
+      "Type": "history",
+      "Total_Issued": 3295.0,
+      "Total_Predicted": 3269.0,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 121.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 116.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 114.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 110.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-22",
+      "Type": "history",
+      "Total_Issued": 3278.0,
+      "Total_Predicted": 3270.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 125.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 119.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 113.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 108.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 104.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-23",
+      "Type": "history",
+      "Total_Issued": 2783.0,
+      "Total_Predicted": 2780.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 104.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 97.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 96.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 96.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 92.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-24",
+      "Type": "history",
+      "Total_Issued": 1960.0,
+      "Total_Predicted": 1947.9,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 74.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 72.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 70.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 66.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 63.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-25",
+      "Type": "history",
+      "Total_Issued": 3265.0,
+      "Total_Predicted": 3269.0,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 120.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 114.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 113.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 112.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-26",
+      "Type": "history",
+      "Total_Issued": 3255.0,
+      "Total_Predicted": 3265.9,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 111.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 109.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 104.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-27",
+      "Type": "history",
+      "Total_Issued": 3252.0,
+      "Total_Predicted": 3270.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 126.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 112.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 110.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 107.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 104.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-28",
+      "Type": "history",
+      "Total_Issued": 3259.0,
+      "Total_Predicted": 3265.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 116.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 114.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 110.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 106.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-29",
+      "Type": "history",
+      "Total_Issued": 3277.0,
+      "Total_Predicted": 3266.9,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 126.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 117.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 115.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 114.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-30",
+      "Type": "history",
+      "Total_Issued": 2810.0,
+      "Total_Predicted": 2776.8,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 102.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 101.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 99.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 98.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 96.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-05-31",
+      "Type": "history",
+      "Total_Issued": 1959.0,
+      "Total_Predicted": 1942.6,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 74.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 72.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 68.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 65.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 62.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-01",
+      "Type": "history",
+      "Total_Issued": 3249.0,
+      "Total_Predicted": 3263.2,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 116.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 109.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 105.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 105.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-02",
+      "Type": "history",
+      "Total_Issued": 3203.0,
+      "Total_Predicted": 3259.9,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 122.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 114.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 113.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 105.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 102.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-03",
+      "Type": "history",
+      "Total_Issued": 3272.0,
+      "Total_Predicted": 3264.0,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 123.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 109.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 107.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 104.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-04",
+      "Type": "history",
+      "Total_Issued": 3288.0,
+      "Total_Predicted": 3259.4,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 123.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 114.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 111.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 108.0
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 102.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-05",
+      "Type": "history",
+      "Total_Issued": 3260.0,
+      "Total_Predicted": 3260.3,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 123.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 119.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-06",
+      "Type": "history",
+      "Total_Issued": 2785.0,
+      "Total_Predicted": 2770.5,
+      "Top_5": [
+        {
+          "name": "Control Switch",
+          "qty": 104.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 102.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 100.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 98.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 93.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-07",
+      "Type": "history",
+      "Total_Issued": 1951.0,
+      "Total_Predicted": 1936.9,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 78.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 72.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 70.0
+        },
+        {
+          "name": "Welding Rod",
+          "qty": 62.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 61.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-08",
+      "Type": "history",
+      "Total_Issued": 3245.0,
+      "Total_Predicted": 3257.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 132.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 116.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 110.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 108.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 108.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-09",
+      "Type": "history",
+      "Total_Issued": 3259.0,
+      "Total_Predicted": 3254.7,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 111.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 106.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 102.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-10",
+      "Type": "history",
+      "Total_Issued": 3184.0,
+      "Total_Predicted": 3259.4,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 107.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 106.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 101.0
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 100.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-11",
+      "Type": "history",
+      "Total_Issued": 3240.0,
+      "Total_Predicted": 3255.2,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 124.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 117.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 103.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 99.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-12",
+      "Type": "history",
+      "Total_Issued": 3281.0,
+      "Total_Predicted": 3256.7,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 124.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 112.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-13",
+      "Type": "history",
+      "Total_Issued": 2792.0,
+      "Total_Predicted": 2766.8,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 107.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 99.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 95.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 93.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 90.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-14",
+      "Type": "history",
+      "Total_Issued": 1963.0,
+      "Total_Predicted": 1934.5,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 71.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 70.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 70.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 67.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 67.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-15",
+      "Type": "history",
+      "Total_Issued": 3266.0,
+      "Total_Predicted": 3255.7,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 116.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 115.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 111.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 110.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 107.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-16",
+      "Type": "history",
+      "Total_Issued": 3250.0,
+      "Total_Predicted": 3253.7,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 123.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 119.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 113.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 105.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 100.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-17",
+      "Type": "history",
+      "Total_Issued": 3250.0,
+      "Total_Predicted": 3258.5,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 120.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 108.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 104.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 102.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-18",
+      "Type": "history",
+      "Total_Issued": 3267.0,
+      "Total_Predicted": 3255.1,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 132.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 120.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 111.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 109.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-19",
+      "Type": "history",
+      "Total_Issued": 3234.0,
+      "Total_Predicted": 3256.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 122.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 114.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 105.0
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 103.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-20",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2767.5,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 105.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 103.6
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 92.6
+        },
+        {
+          "name": "Pulley",
+          "qty": 88.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 87.8
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-21",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 1934.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 76.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 74.9
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 66.6
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 63.2
+        },
+        {
+          "name": "Pulley",
+          "qty": 63.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-22",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3256.8,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 127.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.2
+        },
+        {
+          "name": "Pulley",
+          "qty": 109.9
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 106.1
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 105.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-23",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3254.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 124.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 122.1
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 112.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 110.1
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 103.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-24",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3259.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 126.4
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.9
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 119.6
+        },
+        {
+          "name": "Pulley",
+          "qty": 111.6
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 108.6
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-25",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3255.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 128.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 122.2
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 122.1
+        },
+        {
+          "name": "Pulley",
+          "qty": 113.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 107.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-26",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3256.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 130.8
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 127.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.6
+        },
+        {
+          "name": "Pulley",
+          "qty": 113.9
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 110.2
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-27",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2766.7,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 121.9
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 116.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 103.8
+        },
+        {
+          "name": "Pulley",
+          "qty": 98.8
+        },
+        {
+          "name": "Coal",
+          "qty": 97.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-28",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 1935.3,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 104.6
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 89.8
+        },
+        {
+          "name": "Coal",
+          "qty": 78.5
+        },
+        {
+          "name": "Pulley",
+          "qty": 74.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 73.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-29",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3255.0,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 147.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 141.3
+        },
+        {
+          "name": "Pulley",
+          "qty": 121.6
+        },
+        {
+          "name": "Coal",
+          "qty": 119.5
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-06-30",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3252.2,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 156.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 138.8
+        },
+        {
+          "name": "Coal",
+          "qty": 123.5
+        },
+        {
+          "name": "Pulley",
+          "qty": 121.9
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.2
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-01",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3256.6,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 165.9
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 141.4
+        },
+        {
+          "name": "Coal",
+          "qty": 128.5
+        },
+        {
+          "name": "Pulley",
+          "qty": 123.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-02",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3252.8,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 170.3
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 143.1
+        },
+        {
+          "name": "Coal",
+          "qty": 133.3
+        },
+        {
+          "name": "Pulley",
+          "qty": 124.4
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-03",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3254.3,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 176.5
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 145.5
+        },
+        {
+          "name": "Coal",
+          "qty": 137.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 124.8
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 118.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-04",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2777.4,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 171.5
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 130.4
+        },
+        {
+          "name": "Coal",
+          "qty": 130.2
+        },
+        {
+          "name": "Pulley",
+          "qty": 109.0
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 103.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-05",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 1975.0,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 153.9
+        },
+        {
+          "name": "Coal",
+          "qty": 111.4
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 103.2
+        },
+        {
+          "name": "Pulley",
+          "qty": 83.6
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 76.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-06",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3263.6,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 195.3
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 153.7
+        },
+        {
+          "name": "Coal",
+          "qty": 152.1
+        },
+        {
+          "name": "Pulley",
+          "qty": 129.7
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 119.2
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-07",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3264.0,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 202.0
+        },
+        {
+          "name": "Coal",
+          "qty": 155.1
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 150.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 128.7
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-08",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3272.8,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 208.9
+        },
+        {
+          "name": "Coal",
+          "qty": 158.6
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 150.9
+        },
+        {
+          "name": "Pulley",
+          "qty": 128.6
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 120.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-09",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3270.9,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 209.4
+        },
+        {
+          "name": "Coal",
+          "qty": 161.3
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 150.9
+        },
+        {
+          "name": "Pulley",
+          "qty": 128.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.3
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-10",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3275.3,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 210.9
+        },
+        {
+          "name": "Coal",
+          "qty": 162.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 151.4
+        },
+        {
+          "name": "Pulley",
+          "qty": 126.8
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 119.3
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-11",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2797.9,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 200.3
+        },
+        {
+          "name": "Coal",
+          "qty": 152.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 134.1
+        },
+        {
+          "name": "Pulley",
+          "qty": 109.2
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 103.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-12",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2034.1,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 176.3
+        },
+        {
+          "name": "Coal",
+          "qty": 129.3
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 104.8
+        },
+        {
+          "name": "Pulley",
+          "qty": 81.9
+        },
+        {
+          "name": "Circuit Breaker",
+          "qty": 76.4
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-13",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3277.7,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 210.7
+        },
+        {
+          "name": "Coal",
+          "qty": 165.6
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 153.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 126.2
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-14",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3276.0,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 209.8
+        },
+        {
+          "name": "Coal",
+          "qty": 163.7
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 147.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 123.4
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.2
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-15",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3282.6,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 208.7
+        },
+        {
+          "name": "Coal",
+          "qty": 162.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 145.7
+        },
+        {
+          "name": "Pulley",
+          "qty": 121.6
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.3
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-16",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3278.1,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 200.7
+        },
+        {
+          "name": "Coal",
+          "qty": 159.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 143.6
+        },
+        {
+          "name": "Pulley",
+          "qty": 119.4
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.2
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-17",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3279.9,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 193.6
+        },
+        {
+          "name": "Coal",
+          "qty": 154.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 142.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.1
+        },
+        {
+          "name": "Pulley",
+          "qty": 116.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-18",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2797.9,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 174.4
+        },
+        {
+          "name": "Coal",
+          "qty": 138.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 123.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 101.9
+        },
+        {
+          "name": "Pulley",
+          "qty": 97.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-19",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 1990.6,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 141.9
+        },
+        {
+          "name": "Coal",
+          "qty": 109.7
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 92.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 72.2
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 69.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-20",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3288.5,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 168.1
+        },
+        {
+          "name": "Coal",
+          "qty": 140.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 138.9
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.0
+        },
+        {
+          "name": "Pulley",
+          "qty": 112.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-21",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3290.3,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 159.4
+        },
+        {
+          "name": "Coal",
+          "qty": 132.9
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 131.8
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.3
+        },
+        {
+          "name": "Pulley",
+          "qty": 109.2
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-22",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3300.6,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 151.1
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 129.7
+        },
+        {
+          "name": "Coal",
+          "qty": 126.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.6
+        },
+        {
+          "name": "Sensor",
+          "qty": 108.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-23",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3301.0,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 136.8
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 127.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.5
+        },
+        {
+          "name": "Coal",
+          "qty": 118.6
+        },
+        {
+          "name": "Sensor",
+          "qty": 111.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-24",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3307.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 125.5
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 124.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.4
+        },
+        {
+          "name": "Sensor",
+          "qty": 111.4
+        },
+        {
+          "name": "Coal",
+          "qty": 109.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-25",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2822.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 106.7
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 104.2
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 100.6
+        },
+        {
+          "name": "Sensor",
+          "qty": 97.3
+        },
+        {
+          "name": "Control Switch",
+          "qty": 93.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-26",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 1993.4,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 76.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 74.4
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 69.3
+        },
+        {
+          "name": "Sensor",
+          "qty": 68.8
+        },
+        {
+          "name": "Control Switch",
+          "qty": 65.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-27",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3318.7,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 124.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 114.1
+        },
+        {
+          "name": "Control Switch",
+          "qty": 113.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-28",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3319.6,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 124.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 122.1
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 118.2
+        },
+        {
+          "name": "Sensor",
+          "qty": 114.1
+        },
+        {
+          "name": "Control Switch",
+          "qty": 112.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-29",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3327.1,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 130.9
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.1
+        },
+        {
+          "name": "Control Switch",
+          "qty": 118.4
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 117.7
+        },
+        {
+          "name": "Sensor",
+          "qty": 113.3
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-30",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3326.4,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 138.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 122.7
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 116.9
+        },
+        {
+          "name": "Control Switch",
+          "qty": 116.4
+        },
+        {
+          "name": "Sensor",
+          "qty": 114.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-07-31",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3330.0,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 146.6
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.3
+        },
+        {
+          "name": "Control Switch",
+          "qty": 118.8
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 117.2
+        },
+        {
+          "name": "Sensor",
+          "qty": 112.6
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-01",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2841.9,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 136.5
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 104.7
+        },
+        {
+          "name": "Control Switch",
+          "qty": 101.3
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 100.5
+        },
+        {
+          "name": "Sensor",
+          "qty": 96.6
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-02",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2010.2,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.7
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 74.6
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 72.4
+        },
+        {
+          "name": "Control Switch",
+          "qty": 71.3
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 71.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-03",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3331.7,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 160.5
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 122.5
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.8
+        },
+        {
+          "name": "Control Switch",
+          "qty": 116.3
+        },
+        {
+          "name": "Compressor",
+          "qty": 112.8
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-04",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3328.6,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 165.8
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.6
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 118.9
+        },
+        {
+          "name": "Control Switch",
+          "qty": 113.4
+        },
+        {
+          "name": "Compressor",
+          "qty": 113.3
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-05",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3332.3,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 165.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 120.6
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 120.2
+        },
+        {
+          "name": "Control Switch",
+          "qty": 116.4
+        },
+        {
+          "name": "Compressor",
+          "qty": 114.7
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-06",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3326.9,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 164.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 121.9
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 121.5
+        },
+        {
+          "name": "Compressor",
+          "qty": 116.5
+        },
+        {
+          "name": "Control Switch",
+          "qty": 112.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-07",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3326.5,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 164.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 124.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.7
+        },
+        {
+          "name": "Compressor",
+          "qty": 115.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 111.9
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-08",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2834.1,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 145.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 109.3
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 102.9
+        },
+        {
+          "name": "Compressor",
+          "qty": 101.4
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 96.3
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-09",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 1997.9,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 112.5
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 82.7
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 73.5
+        },
+        {
+          "name": "Compressor",
+          "qty": 72.9
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 72.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-10",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3315.6,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 151.3
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 134.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 118.6
+        },
+        {
+          "name": "Compressor",
+          "qty": 110.7
+        },
+        {
+          "name": "Pulley",
+          "qty": 108.9
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-11",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3308.9,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 148.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 131.5
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.3
+        },
+        {
+          "name": "Pulley",
+          "qty": 109.2
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 108.4
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-12",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3309.6,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 139.2
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 133.8
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.9
+        },
+        {
+          "name": "Pulley",
+          "qty": 110.6
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 109.9
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-13",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3301.5,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 135.4
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 130.6
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 119.1
+        },
+        {
+          "name": "Pulley",
+          "qty": 111.7
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 111.6
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-14",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3298.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 137.7
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 123.8
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 116.5
+        },
+        {
+          "name": "Pulley",
+          "qty": 112.2
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 110.1
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-15",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 2804.2,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 122.4
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 100.8
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 98.9
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 97.2
+        },
+        {
+          "name": "Pulley",
+          "qty": 96.5
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-16",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 1966.8,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 95.1
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 74.1
+        },
+        {
+          "name": "Pulley",
+          "qty": 71.2
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 70.6
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 67.6
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-17",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3284.1,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 145.5
+        },
+        {
+          "name": "Pulley",
+          "qty": 117.4
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 116.8
+        },
+        {
+          "name": "Welding Machine",
+          "qty": 110.3
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 109.0
+        }
+      ]
+    },
+    {
+      "Date": "2026-08-18",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 3277.3,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 141.6
+        },
+        {
+          "name": "Nut Bolt Set",
+          "qty": 119.1
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 117.8
+        },
+        {
+          "name": "Pulley",
+          "qty": 116.6
+        },
+        {
+          "name": "Coal",
+          "qty": 109.8
+        }
+      ]
+    }
+  ],
+  "monthly_trend": [
+    {
+      "Month": "2026-01",
+      "Type": "history",
+      "Total_Issued": 95939.0,
+      "Total_Predicted": 95732.0,
+      "Top_5": [
+        {
+          "name": "M048",
+          "qty": 3414.0
+        },
+        {
+          "name": "M017",
+          "qty": 3403.0
+        },
+        {
+          "name": "M038",
+          "qty": 3397.0
+        },
+        {
+          "name": "M024",
+          "qty": 3354.0
+        },
+        {
+          "name": "M049",
+          "qty": 3246.0
+        }
+      ]
+    },
+    {
+      "Month": "2026-02",
+      "Type": "history",
+      "Total_Issued": 86349.0,
+      "Total_Predicted": 86322.7,
+      "Top_5": [
+        {
+          "name": "M024",
+          "qty": 3047.0
+        },
+        {
+          "name": "M038",
+          "qty": 3030.0
+        },
+        {
+          "name": "M017",
+          "qty": 3005.0
+        },
+        {
+          "name": "M049",
+          "qty": 2965.0
+        },
+        {
+          "name": "M048",
+          "qty": 2941.0
+        }
+      ]
+    },
+    {
+      "Month": "2026-03",
+      "Type": "history",
+      "Total_Issued": 91593.0,
+      "Total_Predicted": 91576.7,
+      "Top_5": [
+        {
+          "name": "M049",
+          "qty": 2154.0
+        },
+        {
+          "name": "M017",
+          "qty": 2150.0
+        },
+        {
+          "name": "M048",
+          "qty": 2115.0
+        },
+        {
+          "name": "M038",
+          "qty": 2101.0
+        },
+        {
+          "name": "M024",
+          "qty": 2050.0
+        }
+      ]
+    },
+    {
+      "Month": "2026-04",
+      "Type": "history",
+      "Total_Issued": 91710.0,
+      "Total_Predicted": 91742.5,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 3352.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 3192.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 3140.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 3066.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 3059.0
+        }
+      ]
+    },
+    {
+      "Month": "2026-05",
+      "Type": "history",
+      "Total_Issued": 92320.0,
+      "Total_Predicted": 92269.6,
+      "Top_5": [
+        {
+          "name": "Metal Sheet",
+          "qty": 3360.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 3246.0
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 3200.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 3041.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 3023.0
+        }
+      ]
+    },
+    {
+      "Month": "2026-06",
+      "Type": "history",
+      "Total_Issued": 58239.0,
+      "Total_Predicted": 90472.0,
+      "Top_5": [
+        {
+          "name": "Industrial Lamp",
+          "qty": 2135.0
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 2131.0
+        },
+        {
+          "name": "Lubricating Oil",
+          "qty": 2017.0
+        },
+        {
+          "name": "Sensor",
+          "qty": 1874.0
+        },
+        {
+          "name": "Control Switch",
+          "qty": 1866.0
+        }
+      ]
+    },
+    {
+      "Month": "2026-07",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 94802.7,
+      "Top_5": [
+        {
+          "name": "Nut Bolt Set",
+          "qty": 4837.7
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 4035.8
+        },
+        {
+          "name": "Coal",
+          "qty": 3908.8
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 3434.5
+        },
+        {
+          "name": "Pulley",
+          "qty": 3336.8
+        }
+      ]
+    },
+    {
+      "Month": "2026-08",
+      "Type": "forecast",
+      "Total_Issued": null,
+      "Total_Predicted": 54196.4,
+      "Top_5": [
+        {
+          "name": "Lubricating Oil",
+          "qty": 2367.5
+        },
+        {
+          "name": "Metal Sheet",
+          "qty": 2150.2
+        },
+        {
+          "name": "Industrial Lamp",
+          "qty": 1954.9
+        },
+        {
+          "name": "Industrial Filter",
+          "qty": 1812.1
+        },
+        {
+          "name": "Pulley",
+          "qty": 1736.6
+        }
+      ]
+    }
+  ]
+}

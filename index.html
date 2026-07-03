@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BSP | Raw Material Inventory &amp; Demand Forecasting</title>
+
+<!-- Bootstrap -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Chart.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+
+<!-- ============ TOP STATUS BAR ============ -->
+<header class="plant-header">
+  <div class="header-rivet header-rivet--tl"></div>
+  <div class="header-rivet header-rivet--tr"></div>
+  <div class="container-fluid">
+    <div class="d-flex align-items-center justify-content-between flex-wrap py-2">
+      <div class="d-flex align-items-center gap-3">
+        <div class="plant-mark">
+          <i class="fa-solid fa-industry"></i>
+        </div>
+        <div>
+          <div class="plant-title">BHILAI STEEL PLANT <span class="plant-title-sub">/// SAIL</span></div>
+          <div class="plant-subtitle">AI-Powered Raw Material Inventory &amp; Demand Forecasting System</div>
+        </div>
+      </div>
+      <div class="d-flex align-items-center gap-4 status-cluster">
+        <div class="status-chip">
+          <span class="status-dot status-dot--live"></span>
+          <span id="liveClock" class="mono">--:--:--</span>
+        </div>
+        <div class="status-chip">
+          <i class="fa-regular fa-calendar"></i>
+          <span id="asOfDate" class="mono">--</span>
+        </div>
+        <div class="status-chip status-chip--accent" id="modelChip">
+          <i class="fa-solid fa-microchip"></i> <span id="trainingMode">Prophet ML Engine</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="header-bar"></div>
+</header>
+
+<main class="container-fluid main-content">
+
+  <!-- ============ ALERT TICKER ============ -->
+  <div class="ticker-wrap">
+    <div class="ticker-label"><i class="fa-solid fa-triangle-exclamation"></i> LIVE ALERTS</div>
+    <div class="ticker-track"><div class="ticker-content" id="tickerContent">Loading alerts...</div></div>
+  </div>
+
+  <!-- ============ KPI STRIP ============ -->
+  <section class="kpi-strip" id="kpiStrip">
+    <!-- injected by JS -->
+  </section>
+
+  <!-- ============ NAVIGATION TABS ============ -->
+  <nav class="nav-tabs-custom mt-3 mb-2">
+    <div class="nav-tab active" onclick="switchTab('overview', this)">Overview & Recommendations</div>
+    <div class="nav-tab" onclick="switchTab('forecasts', this)">All Item Forecasts</div>
+    <div class="nav-tab" onclick="switchTab('trends', this)">Trends & Analytics</div>
+    <div class="nav-tab" onclick="switchTab('training', this)">Training Log</div>
+  </nav>
+
+  <!-- ======================================================= -->
+  <!-- TAB 1: OVERVIEW -->
+  <!-- ======================================================= -->
+  <div class="tab-pane active" id="tab-overview">
+    <!-- ROW: Inventory Status + Category Split -->
+    <section class="row g-3 mt-1">
+      <div class="col-lg-8">
+        <div class="panel h-100">
+          <div class="panel-head">
+            <span class="panel-eyebrow">01</span>
+            <h2>Plant-Wide Consumption Trend</h2>
+            <div class="panel-actions">
+              <div class="btn-group btn-group-sm toggle-group" role="group">
+                <button class="btn toggle-btn active" data-range="daily">Daily</button>
+                <button class="btn toggle-btn" data-range="monthly">Monthly</button>
+              </div>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div style="position: relative; height: 250px; width: 100%;">
+              <canvas id="trendChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="panel h-100">
+          <div class="panel-head">
+            <span class="panel-eyebrow">02</span>
+            <h2>Inventory Value by Category</h2>
+          </div>
+          <div class="panel-body d-flex flex-column justify-content-center">
+            <div style="position: relative; height: 190px; width: 100%;">
+              <canvas id="categoryChart"></canvas>
+            </div>
+            <div id="categoryLegend" class="custom-legend mt-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROW: Stock Gauges + Reorder Table -->
+    <section class="row g-3 mt-1 mb-4">
+      <div class="col-lg-5">
+        <div class="panel h-100">
+          <div class="panel-head">
+            <span class="panel-eyebrow">04</span>
+            <h2>Critical Stock Gauges</h2>
+            <div class="panel-actions">
+              <span class="badge-soft">Lowest days-of-stock first</span>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div id="gaugeList" class="gauge-list"></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="panel h-100">
+          <div class="panel-head">
+            <span class="panel-eyebrow">05</span>
+            <h2>Reorder Recommendations</h2>
+            <div class="panel-actions">
+              <input type="text" id="tableSearch" class="form-control form-control-sm table-search" placeholder="Search material, department, supplier...">
+            </div>
+          </div>
+          <div class="panel-body p-0">
+            <div class="table-responsive reorder-table-wrap">
+              <table class="table reorder-table mb-0" id="reorderTable">
+                <thead>
+                  <tr>
+                    <th>Material</th>
+                    <th>Category</th>
+                    <th class="text-end">Stock</th>
+                    <th class="text-end">Reorder Lvl</th>
+                    <th class="text-end">Days Left</th>
+                    <th>Risk</th>
+                    <th class="text-end">Suggested Qty</th>
+                    <th>Lead Time</th>
+                  </tr>
+                </thead>
+                <tbody id="reorderTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ======================================================= -->
+  <!-- TAB 2: ALL FORECASTS -->
+  <!-- ======================================================= -->
+  <div class="tab-pane" id="tab-forecasts">
+    <section class="row g-3 mt-1" id="forecastExplorer">
+      <div class="col-12">
+        <div class="panel">
+          <div class="panel-head">
+            <span class="panel-eyebrow">03</span>
+            <h2>Demand Forecast Explorer — Detailed View</h2>
+            <div class="panel-actions">
+              <select id="materialSelect" class="form-select form-select-sm material-select"></select>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div class="row g-3">
+              <div class="col-lg-9">
+                <div style="position: relative; height: 300px; width: 100%;">
+                  <canvas id="forecastChart"></canvas>
+                </div>
+              </div>
+              <div class="col-lg-3">
+                <div class="forecast-readout" id="forecastReadout">
+                  <!-- injected -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Grid of all 50 items -->
+    <section class="row g-3 mt-1 mb-4">
+      <div class="col-12">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Inventory Items Overview Grid</h2>
+            <span class="badge-soft ms-3">Click any chart to open in detailed view</span>
+          </div>
+          <div class="panel-body">
+            <div id="sparklineGrid" class="sparkline-grid">
+              <!-- injected by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ======================================================= -->
+  <!-- TAB 3: TRENDS & ANALYTICS -->
+  <!-- ======================================================= -->
+  <div class="tab-pane" id="tab-trends">
+    <section class="row g-3 mt-1 mb-4">
+      <div class="col-lg-6">
+        <div class="panel h-100">
+          <div class="panel-head"><h2>Moving Averages (MA7 & MA14)</h2></div>
+          <div class="panel-body">
+            <div style="margin-bottom:10px;">
+              <select id="maMaterialSelect" class="form-select form-select-sm material-select" style="max-width:300px;"></select>
+            </div>
+            <div style="position: relative; height: 250px; width: 100%;">
+              <canvas id="maChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="panel h-100">
+          <div class="panel-head"><h2>Department Issue Breakdown</h2></div>
+          <div class="panel-body">
+            <div style="position: relative; height: 250px; width: 100%;">
+              <canvas id="deptChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ======================================================= -->
+  <!-- TAB 4: TRAINING LOG -->
+  <!-- ======================================================= -->
+  <div class="tab-pane" id="tab-training">
+    <section class="row g-3 mt-1 mb-4">
+      <div class="col-12">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Prophet ML Training Log</h2>
+          </div>
+          <div class="panel-body">
+            <div class="table-responsive">
+              <table class="table reorder-table" id="trainingLogTable">
+                <thead>
+                  <tr>
+                    <th>Material</th>
+                    <th>Last Trained On</th>
+                    <th>Training Mode</th>
+                    <th>Total Rows Used</th>
+                    <th>MAPE Accuracy</th>
+                  </tr>
+                </thead>
+                <tbody id="trainingLogBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+  <footer class="plant-footer">
+    <div class="container-fluid d-flex justify-content-between flex-wrap py-3">
+      <span>BSP-IMS-AI v2.0 &middot; Industry 4.0 Inventory Intelligence Module</span>
+      <span>Forecast engine: Facebook Prophet &middot; Model avg. MAPE: <span id="footerMape" class="mono">--</span></span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="script.js?v=7"></script>
+</body>
+</html>
