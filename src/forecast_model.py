@@ -25,11 +25,14 @@ logging.getLogger("cmdstanpy").setLevel(logging.ERROR)
 # ----------------------------------------------------------------------
 # CONFIG
 # ----------------------------------------------------------------------
-SOURCE_FILE = "BSP_Inventory_Data.xlsx"
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_RAW_DIR = os.path.join(SCRIPT_DIR, "..", "data", "raw")
+DATA_PROCESSED_DIR = os.path.join(SCRIPT_DIR, "..", "data", "processed")
+SOURCE_FILE = os.path.join(DATA_RAW_DIR, "BSP_Inventory_Data.xlsx")
 TODAY = pd.Timestamp("2026-06-19")
 FORECAST_HORIZON_DAYS = 60
 SAFETY_BUFFER_DAYS = 5
-MODELS_DIR = "models"
+MODELS_DIR = os.path.join(SCRIPT_DIR, "models")
 LOG_FILE = os.path.join(MODELS_DIR, "training_log.json")
 
 parser = argparse.ArgumentParser()
@@ -312,8 +315,9 @@ kpis = {
     "training_mode": actual_mode,
 }
 
+os.makedirs(DATA_PROCESSED_DIR, exist_ok=True)
 forecast_df = pd.DataFrame(forecast_rows)
-forecast_df.to_csv("forecast_results.csv", index=False)
+forecast_df.to_csv(os.path.join(DATA_PROCESSED_DIR, "forecast_results.csv"), index=False)
 
 dashboard_data = {
     "kpis": kpis,
@@ -323,13 +327,13 @@ dashboard_data = {
     "daily_trend": daily_trend_records,
     "monthly_trend": monthly_trend_records,
 }
-with open("dashboard_data.json", "w") as f:
+with open(os.path.join(DATA_PROCESSED_DIR, "dashboard_data.json"), "w") as f:
     json.dump(dashboard_data, f, indent=2, default=str)
 
 forecast_by_material = {}
 for mat_id, g in forecast_df.groupby("Material_ID"):
     forecast_by_material[mat_id] = g.drop(columns=["Material_ID"]).to_dict(orient="records")
-with open("forecast_by_material.json", "w") as f:
+with open(os.path.join(DATA_PROCESSED_DIR, "forecast_by_material.json"), "w") as f:
     json.dump(forecast_by_material, f, default=str)
 
 print("Saved output files.")

@@ -7,18 +7,34 @@ dataset (no dummy data).
 
 ---
 
-## 1. What's in this folder
+## 1. Project Structure
 
-| File                          | Purpose                                                                 |
-|--------------------------------|--------------------------------------------------------------------------|
-| `BSP_Inventory_Data.xlsx`      | Your source dataset (73,050 daily transaction rows, 50 materials, 2026–2029) |
-| `forecast_model.py`            | Python/Prophet pipeline — reads the Excel file, trains one model per material, exports results |
-| `forecast_results.csv`         | Long-format output: actual vs predicted daily consumption per material |
-| `dashboard_data.json`          | KPIs, current stock snapshot, category/department breakdowns, trend series |
-| `forecast_by_material.json`    | Per-material forecast time series used by the chart explorer |
-| `index.html`                   | Dashboard UI (Bootstrap layout)                                        |
-| `style.css`                    | Industrial "control-room" theme                                        |
-| `script.js`                    | Loads the JSON/CSV outputs and renders every chart, table, gauge, KPI  |
+```
+BSP-Inventory-Optimizer/
+├── data/
+│   ├── raw/
+│   │   └── BSP_Inventory_Data.xlsx        # Primary Excel dataset (73,050 daily rows)
+│   └── processed/
+│       ├── dashboard_data.json            # Aggregated KPIs, trend series, department metrics
+│       ├── forecast_by_material.json      # Per-material Prophet forecast time series
+│       └── forecast_results.csv           # Long-format prediction accuracy CSV export
+├── src/
+│   ├── forecast_model.py                  # Prophet ML modeling pipeline script
+│   ├── generate_dashboard.py              # Standalone HTML dashboard builder
+│   ├── models/                            # Saved Prophet serialized JSON models
+│   └── notebooks/
+│       └── exp.ipynb                      # Exploratory Analysis notebook
+├── web/
+│   ├── css/
+│   │   └── style.css                      # Industrial control-room custom CSS
+│   └── js/
+│       └── script.js                      # Chart.js & Dashboard application logic
+├── docs/
+│   ├── BSP_Internship_Report.md           # Full technical report
+│   └── run_readme.md                      # Detailed operational execution guide
+├── index.html                             # Dashboard UI entry point
+└── README.md
+```
 
 ## 2. How the data was used (no dummy data)
 

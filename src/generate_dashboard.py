@@ -29,9 +29,10 @@ from datetime import datetime
 warnings.filterwarnings("ignore")
 
 # ── CONFIGURATION — edit only if your filenames differ ────────
-EXCEL_FILE    = "BSP_Inventory_Data.xlsx"   # your input file
-OUTPUT_FILE   = "BSP_Inventory_Dashboard.html"
-MODELS_DIR    = "models"
+SCRIPT_DIR    = os.path.dirname(os.path.abspath(__file__))
+EXCEL_FILE    = os.path.join(SCRIPT_DIR, "..", "data", "raw", "BSP_Inventory_Data.xlsx")
+OUTPUT_FILE   = os.path.join(SCRIPT_DIR, "..", "BSP_Inventory_Dashboard.html")
+MODELS_DIR    = os.path.join(SCRIPT_DIR, "models")
 LOG_FILE      = os.path.join(MODELS_DIR, "training_log.json")
 CORE_MATS     = ['Iron Ore', 'Coal', 'Coke', 'Limestone', 'Dolomite']
 FORECAST_DAYS = 30

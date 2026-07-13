@@ -27,7 +27,7 @@ async function init() {
   startClock();
   try {
     const [dashRes, fcRes] = await Promise.all([
-      fetch('dashboard_data.json?v=7'), fetch('forecast_by_material.json?v=7'),
+      fetch('data/processed/dashboard_data.json?v=7'), fetch('data/processed/forecast_by_material.json?v=7'),
     ]);
     DASHBOARD = await dashRes.json();
     FORECASTS = await fcRes.json();
